@@ -566,3 +566,15 @@ For Chapters 4–10, the solutions agent **adapts the author's existing *Nets an
 2. **Algebraic topology:** moved to Volume II, at the level of Hatcher Chapters 0–4 plus Bredon's homotopy theory and Steenrod squares. Applications sit next to the theory they use, as in Munkres, not as end-of-book capstones.
 3. **The Three proofs label:** used throughout Part II; allowed elsewhere when a problem really does give traditional, net and filter proofs.
 4. **The *Nets and Filters* companion:** the author has it, and it is adapted for Chapters 4–10.
+5. **Standing preference (2026-12-08, applies to every session):** "I want a thorough, clear, precise book that highlights cross-connections. Do not cut material that illustrates an application of a concept, a different viewpoint, or a cross-connection." In practice: when removing duplication, keep the richer version and replace the other with a pointer; add cross-references and short connection remarks where they help the reader; never shorten a guided proof, example or remark merely for brevity.
+6. **Decisions on the open questions for Parts I–II (2026-12-08; applied by session I-3D, details in the ledger, §§0, 12, 13):**
+   1. 2.4(c): the Challenge proof that $q\times1_{\mathbb Q}$ is not a quotient map stays; no cited theorem.
+   2. The empty set is connected (Munkres). The Chapter 3 Definitions say so explicitly and note where it matters: components and path components are nonempty, and $\pi_0(\varnothing)=\varnothing$.
+   3. Defined terms are set in **bold** at the point of definition, throughout the book (the *Nets and Filters* style); italics are for emphasis.
+   4. Exits keep both shapes: Part I's multi-part ★★ exits, and Part II's one-line exits after the *Nets and Filters* Checkpoints. Each Part II exit names at least one connection, back to Part I or forward to Part III, Volume II or the analysis series, in one line.
+   5. The Core-labelled Part II problems 4.1, 5.1, 6.4, 6.5, 7.2 and 8.4 are added to their chapters' Core proof paths, with live links; they are not relabelled.
+   6. Part II keeps its extra choice tags, the added lettered parts and the 10A heading.
+   7. "Why nets and filters" becomes the Part II opening page, and every part gets a part heading. This is a layout change for final assembly (I-19).
+   8. 6.7 is not on the short course's skip list (it is Core and export E12).
+   9. 6.6 gains a final part (e) on the Hilbert cube (product convergence), the running example of section 4. "Clearly" stays in 10.7(b), as the original *Nets and Filters* question.
+   10. 4.5 keeps the *Nets and Filters* wording, with a pointer to 3.7 for first countability.
