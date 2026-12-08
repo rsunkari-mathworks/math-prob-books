@@ -91,6 +91,7 @@ Stop when you reach the checkpoint the author named. If none was named, stop aft
 - the sessions run, with one line each on outcome, reruns and anything flagged;
 - the editor's or errata agent's report summary, and open questions from the ledger that need the author;
 - export numbers confirmed or published (the analysis agent is waiting for them);
+- for an errata run: which export numbers are now final (exports count as final for the analysis books once their part's errata pass is done);
 - the main file of the checkpoint (the edited part, the exports table, or the review files), sent with SendUserFile. Optionally, build a PDF preview of an edited part with `shared/build.py` and pandoc, if pandoc is available.
 
 Then end. The author starts the next run in a new chat, so that every orchestrator starts with a lean context.
