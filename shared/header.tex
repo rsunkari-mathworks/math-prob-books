@@ -1,0 +1,16 @@
+\usepackage{newunicodechar}
+\newfontfamily\starfont{DejaVu Sans}
+\newunicodechar{★}{{\starfont ★}}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[L]{\small\itshape \doctitleshort}
+\fancyhead[R]{\small\itshape\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\usepackage{enumitem}\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\parskip}{4pt}
+\usepackage{xcolor}\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\newcommand{\workspace}{\par\vspace{1.2em}\noindent{\color{gray}\rule{\linewidth}{0.4pt}}\par\noindent{\small\color{gray}\textit{Work}}\par}
+\providecommand{\doctitleshort}{Category Theory Through Problems}
