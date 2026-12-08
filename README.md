@@ -39,7 +39,7 @@ Suggested runs, in order. Volume I, Volume II and the category theory review can
 |---|---|
 | Volume I, Parts I–II | `sessions I-1 to I-3 of shared/Topology-Through-Problems-Agent-Prompts-v1.md` |
 | Volume I, Part III | `sessions I-4 to I-10` |
-| Volume I, solutions | `sessions I-11 to I-16 (batches may run in parallel)` (first add the Nets and Filters companion to `sources/`) |
+| Volume I, solutions | `sessions I-11 to I-16 (batches may run in parallel)` |
 | Volume I, errata and assembly | `sessions I-17 to I-19` |
 | Volume II, Part I | `sessions II-1 to II-7` |
 | Volume II, Parts II–IV | `sessions II-8 to II-13`, then `II-14 to II-18`, then `II-19 to II-24` (one run each) |
@@ -48,9 +48,9 @@ Suggested runs, in order. Volume I, Volume II and the category theory review can
 
 **At each checkpoint, read what the orchestrator sends you** (the edited part and the editor's report) and answer any open questions before starting the next run. You are the final reviewer.
 
-## Still needed from the author
+## Sources supplied by the author
 
-- Your *Nets and Filters* hints-and-solutions companion, in `sources/`, before the Volume I solutions run.
+- `sources/nets-and-filters-v2.md` and its companion `sources/nets-and-filters-companion-v2.md` (used by the Volume I solutions run).
 
 ## Regenerating the prompt files
 

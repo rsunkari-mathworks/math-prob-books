@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 | Volume I, Parts I–II | Now |
 | 2 | Volume I, Part III | After you've reviewed chat 1 |
-| 3 | Volume I, solutions | After chat 2; first upload your Nets and Filters solutions companion into the `sources/` folder on GitHub |
+| 3 | Volume I, solutions | After chat 2 (the Nets and Filters companion is already in `sources/`) |
 | 4 | Volume I, errata and final assembly | After chat 3 |
 | 5 | Volume II, Part I | Now (independent of Volume I) |
 | 6 | Volume II, Part II | After you've reviewed chat 5 |
@@ -35,7 +35,7 @@ Connect my GitHub repository rsunkari-mathworks/math-prob-books (with push acces
 
 ## Chat 3: Volume I, solutions
 
-**Start:** After chat 2; first upload your Nets and Filters solutions companion into the `sources/` folder on GitHub.
+**Start:** After chat 2 (the Nets and Filters companion is already in `sources/`).
 
 ```text
 Connect my GitHub repository rsunkari-mathworks/math-prob-books (with push access) and clone it. Read README.md and shared/ORCHESTRATOR.md in full, then act as orchestrator: run sessions I-11 to I-16 of shared/Topology-Through-Problems-Agent-Prompts-v1.md (the solutions batches may run in parallel), exactly as ORCHESTRATOR.md describes. Commit and push after each session, and stop at the checkpoint to report to me.
