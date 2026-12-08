@@ -2,7 +2,7 @@
 
 *The shared memory between agent sessions. Every drafting, editing and errata agent reads this file first and returns an updated copy before finishing. Keep the file name; the updated copy replaces the previous one. Do not delete rows: mark them as moved or removed, with a reason.*
 
-**Last updated by:** Second author-decisions session for Parts I–II, 2026-12-08: the author's answers to the three open questions of the errata pass applied (choice tags: no new tags, the 8.8 lead tag kept; 11.8(b) to be drafted as a second proof through normality, compared with 3.9(e); 5.5 lowered to ★★). Part file updated in place (5.5 header; one clause in 3.9(e)); outline §5 (3.9, 11.8(b)), the outline's NF star table and outline §11 item 7 updated; no solutions file needed a change; no renumbering; no export statement changed. Report: `notes/Topology-Through-Problems-I-Part1-2-Author-Decisions-2-Report-v1.md`; answers in §12, changes in §9. Previous: Errata session for Parts I–II, 2026-12-08: the errata of solutions batches S1–S4 verified and applied (six accepted, none rejected; S3-1 accepted in a sharpened wording). Part file corrected in place; solutions files S1, S3 and S4 brought into agreement; no renumbering; no export statement changed. Report: `notes/Topology-Through-Problems-I-Errata-Report-Parts-v1.md`; log in §11, changes in §9. Previous: Session I-3D (the author's decisions on the open questions for Parts I–II applied), 2026-12-08. Report: `notes/Topology-Through-Problems-I-Part1-2-Author-Decisions-Report-v1.md`; the part file was updated in place; the author's answers are in §12, the changes in §9, and the instructions for final assembly in §13. Previous: Session I-3 (editor, Parts I–II: toolkit and Chapters 1–10), 2026-12-08. Merged part file: `parts/Topology-Through-Problems-I-Part1-2-v1.md`; editor's report: `notes/Topology-Through-Problems-I-Part1-2-Editor-Report-v1.md`; first exports table: `Topology-I-Exports-v1.md`. Previous: Session I-2 (Part II, Chapters 4–10, drafting from *Nets and Filters* v2), 2026-12-08; Session I-1 (toolkit and Chapters 1–3, drafting), 2026-12-08
+**Last updated by:** Session I-4 (drafting, Chapter 11. Separation axioms and Urysohn's lemma), 2026-12-08. Chapter file: `chapters/Topology-Through-Problems-I-Ch11-v1.md`; notes (solutions-needed list, outline changes, open questions, checks): `notes/Topology-Through-Problems-I-Ch11-Notes-v1.md`. Problems 11.1–11.8 keep the outline's numbers; one unnumbered prerequisite problem (`prep-uniform-limits`) and Exit 11 added. Exports E1 (11.2(a), (b)), E2 (11.4) and E4 (11.6(b), (c)) drafted, in forms stronger than required (§3). Changes in §9 (rows I-4), questions in §12. Previous: Second author-decisions session for Parts I–II, 2026-12-08: the author's answers to the three open questions of the errata pass applied (choice tags: no new tags, the 8.8 lead tag kept; 11.8(b) to be drafted as a second proof through normality, compared with 3.9(e); 5.5 lowered to ★★). Part file updated in place (5.5 header; one clause in 3.9(e)); outline §5 (3.9, 11.8(b)), the outline's NF star table and outline §11 item 7 updated; no solutions file needed a change; no renumbering; no export statement changed. Report: `notes/Topology-Through-Problems-I-Part1-2-Author-Decisions-2-Report-v1.md`; answers in §12, changes in §9. Previous: Errata session for Parts I–II, 2026-12-08: the errata of solutions batches S1–S4 verified and applied (six accepted, none rejected; S3-1 accepted in a sharpened wording). Part file corrected in place; solutions files S1, S3 and S4 brought into agreement; no renumbering; no export statement changed. Report: `notes/Topology-Through-Problems-I-Errata-Report-Parts-v1.md`; log in §11, changes in §9. Previous: Session I-3D (the author's decisions on the open questions for Parts I–II applied), 2026-12-08. Report: `notes/Topology-Through-Problems-I-Part1-2-Author-Decisions-Report-v1.md`; the part file was updated in place; the author's answers are in §12, the changes in §9, and the instructions for final assembly in §13. Previous: Session I-3 (editor, Parts I–II: toolkit and Chapters 1–10), 2026-12-08. Merged part file: `parts/Topology-Through-Problems-I-Part1-2-v1.md`; editor's report: `notes/Topology-Through-Problems-I-Part1-2-Editor-Report-v1.md`; first exports table: `Topology-I-Exports-v1.md`. Previous: Session I-2 (Part II, Chapters 4–10, drafting from *Nets and Filters* v2), 2026-12-08; Session I-1 (toolkit and Chapters 1–3, drafting), 2026-12-08
 
 ## 0. Standing instructions from the author (every session reads and follows these)
 
@@ -39,7 +39,7 @@ In practice, for every drafting, editing, solutions, errata and assembly session
 | 8 | drafted (I-2) | edited (I-3) | batch S3 | applied (errata session, Parts I–II) |
 | 9 | drafted (I-2) | edited (I-3) | batch S4 | applied (errata session, Parts I–II) |
 | 10 | drafted (I-2) | edited (I-3) | batch S4 | applied (errata session, Parts I–II) |
-| 11 | | | | |
+| 11 | drafted (I-4) | | | |
 | 12 | | | | |
 | 13 | | | | |
 | 14 | | | | |
@@ -141,14 +141,16 @@ Pre-filled from the outline with status *planned*. Prerequisite problems appear 
 | 10.7 | problem-10-7 | The proof ledger (NF E.2) | ★★ | Ledger of what each multiple proof used | edited |
 | 10.8 | problem-10-8 | Nets are not redundant (NF E.3) | ★★ | Essay: when nets, when covers, why filters | edited |
 | Exit 10 | exit-10 | Cauchy filters without diameters | ★ | Cauchy filters via $\varepsilon$-small sets $B\times B\subseteq\{\rho<\varepsilon\}$, the form used in Chapter 16 | edited |
-| 11.1 | problem-11-1 | Core: how separation axioms behave | ★★ | | planned |
-| 11.2 | problem-11-2 | Core: which spaces are normal | ★★ | | planned |
-| 11.3 | problem-11-3 | Extension: products need not be normal | ★★★ | | planned |
-| 11.4 | problem-11-4 | Core: Urysohn's lemma | ★★★ | | planned |
-| 11.5 | problem-11-5 | Two proofs: Urysohn's lemma for metric spaces | ★★ | | planned |
-| 11.6 | problem-11-6 | Core: the Tietze extension theorem | ★★★ | | planned |
-| 11.7 | problem-11-7 | Core: completely regular spaces and the cube | ★★ | | planned |
-| 11.8 | problem-11-8 | Application: quotients by closed relations | ★★ | (a) a compact Hausdorff space modulo a closed equivalence relation is Hausdorff (normality, closed quotient map); (b) **a second proof**, through normality, that finite CW complexes and $\mathbb{RP}^n$ are Hausdorff (3.9(e), 3.8(d)), with a short comparison with the direct proof of 3.9(e) (author's decision, 2026-12-08; outline §5) | planned |
+| 11.1 | problem-11-1 | Core: how separation axioms behave | ★★ | (a) Closed-neighborhood forms of "separates points from closed sets" and "separates closed sets"; normal ⇒ regular ⇒ Hausdorff; (b) subspaces and products of T1, Hausdorff, regular spaces (Sorgenfrey plane regular); (c) closed subspaces of normal spaces are normal; (d) $\mathbb R_K$ is Hausdorff, not regular | drafted (I-4) |
+| 11.2 | problem-11-2 | Core: which spaces are normal | ★★ | **E1:** (a) metric spaces are normal, via $d(x,A)/(d(x,A)+d(x,B))$; (b) compact Hausdorff spaces are normal (3.4(a), choice-free); (c) regular Lindelöf ⇒ normal (shrinking $U_n'$, $V_n'$), so second countable regular ⇒ normal; (d) $\mathbb R_\ell$ normal, two proofs (via (c); directly, choice-free) | drafted (I-4) |
+| 11.3 | problem-11-3 | Extension: normality is not preserved by products or subspaces (retitled by I-4; outline: "products need not be normal") | ★★★ | (a) Jones's lemma as an injection $\mathcal P(E)\to\mathcal P(Q)$ (choice flagged); (b) Cantor's theorem, $\mathcal P(\mathbb Q)\hookrightarrow\mathbb R$: no closed discrete set $\cong\mathbb R$; (c) Sorgenfrey plane not normal, not Lindelöf; (d) deleted Tychonoff plank $T^*\subseteq[0,\omega_1]\times Z$: open subspace of a normal space, not normal | drafted (I-4) |
+| 11.4 | problem-11-4 | Core: Urysohn's lemma | ★★★ | **E2**, for every space that separates closed sets: (a) dyadic family $U_r$; (b) $f=\inf\{r:x\in U_r\}$; (c) continuity via the subbasis of rays; (d) dependent choice; (e) Urysohn functions characterize normality; (f) zero sets are closed $G_\delta$; $\{\omega_1\}$ is not a zero set of $[0,\omega_1]$. Bridge (dyadic rationals level by level, example on $[0,3]$) before it | drafted (I-4) |
+| 11.5 | problem-11-5 | Two proofs: Urysohn's lemma for metric spaces | ★★ | (a) Traditional, via 11.2(a) and 11.4 (DC); (b) explicit $g$: exact zero sets, Lipschitz constant $1/d(A,B)$ and its sharpness, choice-free family $U_r=\{g<\tfrac{1+r}2\}$; (c) compare: choice, Lipschitz bounds, generality | drafted (I-4) |
+| Prerequisite | prep-uniform-limits | Uniform limits and the M-test | ★ | Uniform limits of continuous real functions on a space are continuous; Weierstrass M-test; $x^n$ on $[0,1]$. Placed before 11.6 | drafted (I-4) |
+| 11.6 | problem-11-6 | Core: the Tietze extension theorem | ★★★ | **E4**, for every space that separates closed sets: (a) one-third step; (b) bounded case, same bound, values in $[a,b]$; (c) unbounded case via $\theta(t)=t/(1+|t|)$ and an Urysohn correction, values in $(a,b)$; (d) Tietze characterizes normality; (e) hypotheses: closed $A$, cube-valued maps extend, $S^1$-valued need not (Volume II, E20); choice (DC; none for metric $X$). Bridge (approximating in thirds) before it | drafted (I-4) |
+| 11.7 | problem-11-7 | Core: completely regular spaces and the cube | ★★ | (a) normal ⇒ c.r. ⇒ regular; subspaces and products; LCH ⇒ c.r. forward to 13.3; (b) **embedding** $X\to[0,1]^{C(X,[0,1])}$ via initial topologies (2.1), and for any family $\mathcal F$ separating points from closed sets (used by 12.2); choice-free; (c) c.r. ⇔ subspace of a compact Hausdorff space; compact Hausdorff ⇔ closed subspace of a cube (CT 12E prerequisite (d)) | drafted (I-4) |
+| 11.8 | problem-11-8 | Application: quotients by closed relations | ★★ | (a) For compact Hausdorff $X$: $X/R$ Hausdorff ⇔ $R$ closed (closed projection, normality, saturated shrinking); tests 3.8(a), 3.9(e); (b) **a second proof**, through normality, that finite CW complexes are Hausdorff ($R=\Delta\cup\Gamma\cup\Gamma^t\cup(\varphi\times\varphi)^{-1}\Delta$, induction on skeleta), and that $\mathbb{RP}^n$ is Hausdorff (antipodal graph); (c) comparison with the direct proof of 3.9(e) (author's decision, 2026-12-08; outline §5) | drafted (I-4) |
+| Exit 11 | exit-11 | What closed maps preserve | ★★ | T1 and normality pass to closed continuous images; Hausdorff, regular, c.r. do not (deleted plank with $A$, $B$ collapsed); summary for closed images, subspaces, products | drafted (I-4) |
 | 12.1 | problem-12-1 | Core: countable products of metric spaces | ★★ | | planned |
 | 12.2 | problem-12-2 | Core: Urysohn's metrization theorem | ★★★ | | planned |
 | 12.3 | problem-12-3 | Core: compact metrizable spaces | ★★ | | planned |
@@ -183,10 +185,10 @@ Pre-filled from the outline with status *planned*. Prerequisite problems appear 
 
 | Export | Provisional location (outline) | Confirmed problem number | Confirmed by | Consumed by |
 |---|---|---|---|---|
-| E1 Normality (metric; compact Hausdorff) | 11.2(a), (b) | | | III.16; used by E2–E4 |
-| E2 Urysohn's lemma | 11.4 | | | used by E3, E4 |
+| E1 Normality (metric; compact Hausdorff) | 11.2(a), (b) | **11.2(a)** (metric spaces are normal) and **11.2(b)** (compact Hausdorff spaces are normal; choice-free). Also 11.2(c): regular Lindelöf spaces are normal | I-4 (drafted); to be confirmed by I-10 | III.16; used by E2–E4 |
+| E2 Urysohn's lemma | 11.4 | **11.4**, proved for every space that *separates closed sets* (stronger than E2: T1 not used); dependent choice (11.4(d)). Converse 11.4(e) | I-4 (drafted); to be confirmed by I-10 | used by E3, E4 |
 | E3 Urysohn, LCH form, with the $K\subseteq V\subseteq\overline V\subseteq U$ lemma | 13.1(c), 13.3 | | | I.5, III.16 |
-| E4 Tietze, bounded and unbounded | 11.6 | | | I.2, I.5 |
+| E4 Tietze, bounded and unbounded | 11.6 | **11.6(b)** (bounded: $f:A\to[-M,M]$ extends with the same bound; also $[a,b]$-valued) and **11.6(c)** (unbounded: $f:A\to\mathbb R$ extends; also $(a,b)$-valued), for closed $A$ in any space that separates closed sets (stronger than E4). Converse 11.6(d). Choice: dependent, through 11.4; none for metric $X$ (11.6(e)) | I-4 (drafted); to be confirmed by I-10 | I.2, I.5 |
 | E5 Partitions of unity on compact sets, LCH | 13.4 | | | III.16 |
 | E6 Urysohn metrization; compact Hausdorff metrizable iff second countable | 12.2, 12.3(a) | | | III.16 |
 | E7 One-point compactification; open subsets of LCH spaces | 13.2(a), 13.1(b) | | | III.16 |
@@ -264,6 +266,15 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | convergence (on a set), topological convergence | 10A, before 10.4 |  |
 | null set, almost everywhere | Background before 10.5 | elementary definition; Analysis Book I owns Lebesgue measure |
 | $\varepsilon$-small set | Exit 10 | preview of entourages (Ch. 16) |
+| separates points from closed sets, separates closed sets, regular, normal, Urysohn function, completely regular, Tychonoff space, $C(X)$, $C(X,[0,1])$, cube $[0,1]^J$ | Ch. 11 Definitions | T1 is part of regular, normal and completely regular (outline; Munkres), with a note on other conventions (T3, T3½, T4). 11.4 and 11.6 are stated for spaces that separate closed sets. T1 and Hausdorff recalled from Ch. 1, not redefined |
+| $\mathbb R_K$ (the K-topology) | 11.1(d) | Hausdorff, not regular |
+| Sorgenfrey plane $\mathbb R_\ell\times\mathbb R_\ell$ | 11.1(b), 11.3(c) | name only (a product) |
+| discrete subset | 11.3 (lead) | subspace topology discrete |
+| deleted Tychonoff plank $T^*$ | 11.3(d) | $T=[0,\omega_1]\times Z$, $Z=\{0\}\cup\{1/n\}$ |
+| dyadic rationals $\mathcal D$, levels $\mathcal D_n$, neighbors $r^\pm$ | Bridge before 11.4 | |
+| zero set, $G_\delta$ set | 11.4(f) | $G_\delta$ is used again in 13.6 ("$\mathbb Q$ is not $G_\delta$") |
+| converges uniformly; Weierstrass M-test | Prerequisite problem before 11.6 (`prep-uniform-limits`) | for real functions on a set or a space; Analysis Book I owns uniform convergence in metric spaces |
+| saturation $R[C]$, class $R[x]$, closed equivalence relation | 11.8 (lead) | |
 
 ## 6. Notation register
 
@@ -303,6 +314,17 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | $\beta D$, $\widehat A$, $\iota$, $\bar f$, $e_n$ | ultrafilter space, hat sets, principal embedding, extension, principal ultrafilter at $n$ | 9B, 9.9, 9.10 |
 | $\chi_{\mathcal U}$ | indicator of an ultrafilter in $\{0,1\}^{\mathcal P(D)}$ | 9.8 |
 | $S(P)$, $\operatorname{mesh}(P)$, $\le'$ | Riemann sum, mesh, mesh preorder | 10.3 |
+| $C(X)$, $C(X,[0,1])$ | continuous maps into $\mathbb R$, into $[0,1]$ | Ch. 11 Definitions |
+| $[0,1]^J$ | cube | Ch. 11 Definitions |
+| $\mathbb R_K$, $K=\{1/n\}$ | K-topology on $\mathbb R$ | 11.1(d) |
+| $E$, $Q$, $U_S$, $V_S$ | closed discrete set, countable dense set, separating sets in Jones's lemma | 11.3(a) |
+| $L$ | antidiagonal $\{(x,-x)\}$ | 11.3(c) |
+| $T$, $T^*$, $Z$ | Tychonoff plank, deleted plank, $\{0\}\cup\{1/n\}$ | 11.3(d) |
+| $\mathcal D$, $\mathcal D_n$, $r^\pm$, $U_r$ | dyadic rationals in $[0,1]$, levels, neighbors, Urysohn family | Bridge before 11.4, 11.4(a) |
+| $d(A,B)$ | $\inf\{d(a,b):a\in A,b\in B\}$ | 11.5 |
+| $\theta(t)=t/(1+\lvert t\rvert)$ | homeomorphism $\mathbb R\to(-1,1)$ | 11.6(c) |
+| $e:X\to[0,1]^{C(X,[0,1])}$ | evaluation embedding | 11.7(b) |
+| $R[C]$, $R[x]$, $\Gamma$, $\Gamma^t$ | saturation, class, graph of $\varphi$, transpose | 11.8 |
 
 ## 7. Forward references
 
@@ -316,9 +338,9 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | $q\times1_Z$ is a quotient map for LCH $Z$ (14.3(c)) | 2.4(c) | 14.3(c) | no (later chapter) |
 | Traditional proofs of 3.4/3.5 revisited as Three proofs (7.5, 7.7, 7.9, 7.10, 9.1) | Ch. 3 Core path | 7.5, 7.7, 7.9, 7.10, 9.1 | yes (I-2; recall-and-compare edits); verified and linked I-3 |
 | $[0,\omega_1)$ sequentially compact not compact (7.8); $\beta\mathbb N$ compact not sequentially compact (9.10) | 3.6(f) | 7.8, 9.10 | yes (I-2); verified and linked I-3 |
-| Sorgenfrey line: normal (11.2(d)), square not normal (11.3), not metrizable (12.2) | 3.7(c) | 11.2(d), 11.3, 12.2 | no (later chapter) |
-| $\mathbb{RP}^n$ Hausdorff, second proof (11.8(b)) | 3.8(d) | 11.8(b) | no (later chapter). Author confirmed (2026-12-08): 11.8(b) is written as a second proof (outline §5) |
-| Every finite CW complex is Hausdorff (11.8(b)) | 3.9(e) | 11.8(b) | **Superseded (errata session, S1-3):** 3.9(e) now proves it directly (attaching cells to a Hausdorff space), and its text reads "Problem 11.8(b) gives a second proof, through normality". The Chapter 11 drafter should write 11.8(b) as a *second proof* of 3.9(e), not as "completing 3.9(d)" (outline §5, 11.8(b)). **Author confirmed (2026-12-08):** 11.8(b) is a second proof, through normality, ending with a short comparison with 3.9(e); outline §5 now says so, and 3.9(e) now reads "gives a second proof, through normality, and compares the two". Second proof: no (later chapter) |
+| Sorgenfrey line: normal (11.2(d)), square not normal (11.3), not metrizable (12.2) | 3.7(c) | 11.2(d), 11.3, 12.2 | partly (I-4: 11.2(d), normal, two proofs; 11.3(c), the square is not normal; 12.2 later) |
+| $\mathbb{RP}^n$ Hausdorff, second proof (11.8(b)) | 3.8(d) | 11.8(b) | yes (I-4: 11.8(b), through the closed relation $\Delta\cup\{(x,-x)\}$ and 11.8(a); also through the cell structure). Author confirmed (2026-12-08): 11.8(b) is written as a second proof (outline §5) |
+| Every finite CW complex is Hausdorff (11.8(b)) | 3.9(e) | 11.8(b) | **Superseded (errata session, S1-3):** 3.9(e) now proves it directly (attaching cells to a Hausdorff space), and its text reads "Problem 11.8(b) gives a second proof, through normality". The Chapter 11 drafter should write 11.8(b) as a *second proof* of 3.9(e), not as "completing 3.9(d)" (outline §5, 11.8(b)). **Author confirmed (2026-12-08):** 11.8(b) is a second proof, through normality, ending with a short comparison with 3.9(e); outline §5 now says so, and 3.9(e) now reads "gives a second proof, through normality, and compares the two". Second proof: **yes (I-4)**: 11.8(b) (induction on skeleta with the closed relation $\Delta\cup\Gamma\cup\Gamma^t\cup(\varphi\times\varphi)^{-1}(\Delta)$), and the comparison with 3.9(e) is 11.8(c) |
 | Sequences suffice with countable neighborhood bases (4.5) | Exit 3(b) | 4.5 | yes (I-2; 4.5(d) points back to Exit 3(b)); verified and linked I-3 |
 | $e:[0,1)\to S^1$ repaired by the quotient $[0,1]/\{0\sim1\}$ (3.8(a)) | 1.3(b) | 3.8(a) | yes; verified I-3 |
 | Pasting lemma as a final-topology statement (2.3(a)); used for paths (3.2) and gluing (2.5(c)) | 1.3(c), Ch. 1 Core path | 2.3(a), 3.2(a), 2.5(c) | yes; verified I-3 |
@@ -342,7 +364,19 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | The third role of filters (constructing points) returns in Chapter 15: Stone–Čech for Tychonoff spaces, compared with $\beta D$ | Exit 9 (I-3D) | 15.2, 15.3 | no (later chapter) |
 | Backward connections added to Part II exits: Exit 4 → Exit 3(b); Exit 5 → Ch. 1 neighborhood bases and 5.1; Exit 6 → 3.6(c); Exit 8 → 3.5(a)–(b) | Exits 4–6, 8 (I-3D) | Part I | yes (live links, verified I-3D) |
 | Part headings for Parts I–III, and "Why nets and filters" as the Part II opening page | Author decision 7 (I-3D) | Final assembly I-19 (see §13) | no (I-19) |
-| Part III references in Parts I–II written as plain text (2.4(c) → 14.3(c); 3.7(c) and Ch. 3 Core path → 11.2(d), 11.3, 12.2; 3.8(d), 3.9(e) → 11.8(b); Ch. 9 → 15.3; Chapter 16; added by I-3D: 6.6(e) → 12.1, 12.4; Ch. 4 Core path → Chapter 12; Exits 7, 9 → Chapter 15) | Chs. 2, 3, 4, 6, 7, 9, 10 | editor of Part III / assembly | I-3: kept as plain text (targets not yet drafted); Part I→Part II references are now live links |
+| Part III references in Parts I–II written as plain text (2.4(c) → 14.3(c); 3.7(c) and Ch. 3 Core path → 11.2(d), 11.3, 12.2; 3.8(d), 3.9(e) → 11.8(b); Ch. 9 → 15.3; Chapter 16; added by I-3D: 6.6(e) → 12.1, 12.4; Ch. 4 Core path → Chapter 12; Exits 7, 9 → Chapter 15) | Chs. 2, 3, 4, 6, 7, 9, 10 | editor of Part III / assembly | I-3: kept as plain text (targets not yet drafted); Part I→Part II references are now live links. I-4: the Chapter 11 targets now exist (11.2(d), 11.3, 11.8(b) in `chapters/Topology-Through-Problems-I-Ch11-v1.md`); the Part III editor (I-10) may convert the references to them in 3.7(c), the Ch. 3 Core path, 3.8(d) and 3.9(e) to live links |
+| Locally compact Hausdorff spaces are completely regular (13.3; also from 13.2 and 11.7(c)) | 11.7(a), Ch. 11 Core path | 13.3 | no (later chapter) |
+| Second countable regular spaces are normal; Urysohn's metrization starts from this | 11.2(c) | 12.2(a) | no (later chapter) |
+| A countable family separating points from closed sets embeds $X$ in the Hilbert cube | 11.7(b) | 12.2(b), (c) | no (later chapter) |
+| Urysohn functions build a metric (metrization reverses 11.5) | 11.5(c), Ch. 11 Core path | 12.2 | no (later chapter) |
+| Stone–Čech as the closure of $e(X)$ in the cube | 11.7(c), Ch. 11 Core path | 15.2(a) | no (later chapter) |
+| Urysohn's lemma used for the LCH form | Ch. 11 Core path | 13.3 | no (later chapter) |
+| Rational and irrational points of the antidiagonal of $\mathbb R_\ell^2$ cannot be separated, once Baire is available (optional remark, "you can show") | 11.3(c) | 13.6 (Baire for LCH spaces, including $\mathbb R$) | optional: nothing to deliver beyond the Baire theorem of 13.6 |
+| No retraction $D^2\to S^1$, so $S^1$-valued maps need not extend | 11.6(e) | Volume II (export E20) | external (Volume II) |
+| The explicit Urysohn formula extends to topologies given by pseudometrics | 11.5(c) | Exit 16 | no (later chapter) |
+| Hausdorff continuous images of compact metric spaces are metrizable | Exit 11(c) | 12.3(b) | no (later chapter) |
+| CW complexes with infinitely many cells (where the radial proof of 3.9(e) adapts) | 11.8(c) | Volume II | external (Volume II) |
+| Tietze's theorem (E4) imported by Analysis Book I | Ch. 11 Core path | Analysis Book I, Chs. 2, 5 | external |
 
 ## 8. Choice log
 
@@ -374,6 +408,16 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | 10.2 | countable; NF list. 10.3(b) inherits it through 10.2, now tagged in the text and named in the choice list of "Why nets and filters" (erratum S4-2). For $\mathbb R$ it is avoidable (lim sup of the Cauchy net, as in 7.10(c)); the S4 solution of 10.2(c) says so |
 | Choice-free by design in Part II | 4.2 (pairs), 5.4, 7.2(b), 7.3 (triples), 7.4, 7.5, 7.9(e), 9.5 (the point of the problem), 9.9(a)–(c) |
 | 6.6(e) | none (the neighborhood base at $x$ in $[0,1]^{\mathbb N}$ is explicit; only finitely many radii are compared). The remark that sequences then suffice goes through 4.5(b)–(c), which use countable choice |
+| 11.2(d), first proof | countable, through 3.7(c) (the Lindelöf property of $\mathbb R_\ell$) |
+| 11.3(a) | a choice function on $\mathcal P(E)$ (one pair $U_S$, $V_S$ for each $S\subseteq E$) |
+| 11.3(d), 11.4(f), Exit 11(b) | countable, through T3(c) (a strict upper bound of countably many $\alpha_n$; the $\alpha_n$ themselves are taken least, so no choice) |
+| 11.4 | dependent choice (the level-by-level construction of the $U_r$, 11.4(d)). The text does not claim that Urysohn's lemma is equivalent to DC |
+| 11.5(a) | dependent, through 11.4 |
+| 11.6(a)–(c) | dependent, through 11.4 (each correction depends on the previous residual); none for metric $X$ (explicit functions of 11.5(b)), as 11.6(e) asks |
+| 11.6(e) | a choice function, for infinite $J$ (one extension of each coordinate of a cube-valued map) |
+| 11.7(a) | dependent, through 11.4 (normal ⇒ completely regular); subspaces and products: none |
+| 11.7(c) | Zorn, through 9.3 ("only if": the cube is compact); dependent, through 11.4 ("if") |
+| Choice-free by design in Ch. 11 (noted in text) | 11.1(b) (finitely many choices); 11.2(b) (through 3.4(a)); 11.2(c) (given the Lindelöf property: one subcover, no choice function); 11.2(d), second proof (least $n$); 11.3(b) (Cantor); 11.5(b) (explicit formula); 11.7(b) (uses all of $C(X,[0,1])$; compare 4.2(c)); 11.8 (closed projection 7.5, 11.2(b)); prerequisite before 11.6 |
 | Choice-free by design (noted in text) | 2.2(b) openness of projections; 3.4(a) separation lemma; 3.5(a)–(b) tube lemma and products; 3.6(c); 3.7(c) non-second-countability; T2(b) |
 
 ## 9. Changes to the outline
@@ -449,6 +493,20 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | Author decisions 2 (Parts I–II) | Outline §5: 3.9(d) "Hausdorff (forward reference to 11.8)" annotated as proved directly in the book's 3.9(e); 11.8(b) rewritten as a second proof, through normality (induction on skeleta with a closed attaching relation), ending with a short comparison with 3.9(e). Part file, 3.9(e): "(Problem 11.8(b) gives a second proof, through normality, and compares the two.)" (was "…through normality.)"). 3.8(d)'s pointer already said "second proof" and is unchanged | Author's answer: "Multiple expositions of the same thing is very instructive!" |
 | Author decisions 2 (Parts I–II) | Choice tags: no change to the text. The 8.8 lead tag is kept; no tags added to 8.7(b), 9B or the Bridge before 8.6. Convention recorded in §0 and outline §11 item 7 | Author's answer: "We don't need to add Choice tag unless you think it helps"; the 8.8 tag helps (it marks (a)–(d) choice-free for 10.7) |
 | Author decisions 2 (Parts I–II) | Outline §11 item 7 added: the three decisions | Record of the author's answers |
+| I-4 | Definitions: "separates points from closed sets" and "separates closed sets" named; regular, normal, completely regular include T1 (as the outline says), with a note on other conventions. 11.4 and 11.6 stated for spaces that separate closed sets | Stronger than E2 and E4, which say "normal"; T1 plays no role in the constructions |
+| I-4 | A ladder table (implications and the counterexample for each converse) and a Worked example (closed sets $\{n\}$, $\{n+1/n\}$ at distance $0$ in $\mathbb R$) after the Definitions | Concrete test case; sets up 11.2(a) and 11.5(b); cross-connections (standing preference) |
+| I-4 | 11.1 reordered: (a) closed-neighborhood characterizations (with normal ⇒ regular ⇒ Hausdorff), then (b) subspaces and products of T1, Hausdorff and regular spaces. Added (c) closed subspaces of normal spaces are normal, and (d) $\mathbb R_K$, Hausdorff but not regular | The product proof in (b) uses (a); the ladder needs a Hausdorff, non-regular example; (c) is contrasted with 11.3(d) |
+| I-4 | 11.2(b) also derives the 3.4(b) form; 11.2(c) notes that it reproves (b) and that second countable regular spaces are normal (for 12.2(a)); 11.2(d) adds a second, choice-free direct proof that $\mathbb R_\ell$ is normal | Multiple expositions (author, 2026-12-08); choice flagging |
+| I-4 | 11.3 retitled "[Extension: normality is not preserved by products or subspaces]". Jones's lemma proved as an injection $\mathcal P(E)\to\mathcal P(Q)$, its choice flagged; the flagged $2^{\mathfrak c}>\mathfrak c$ is proved as Cantor's theorem in (b), with an injection $\mathcal P(\mathbb Q)\to\mathbb R$, so no Theorem (cited) is needed. (c) adds: $\mathbb R_\ell^2$ is not Lindelöf, and completely regular ⇏ normal. New (d): the deleted Tychonoff plank (open subspace of a normal space, not normal) | The outline asked to flag $2^{\mathfrak c}>\mathfrak c$; proving it is within reach and avoids a citation. (d) uses the running example $[0,\omega_1]$ and is used by the ladder, 11.7(a) and Exit 11(b) |
+| I-4 | Bridge before 11.4: the dyadic rationals level by level, plus a computed example on $[0,3]$ and the converse (an Urysohn function gives a dyadic family $\{f<\tfrac{1+r}2\}$) | Outline Bridge; concrete test case |
+| I-4 | 11.4(c): continuity through the subbasis of rays (1.3(a)(iii)). New 11.4(f): zero sets are closed $G_\delta$ sets; every closed subset of a metric space is a zero set; $\{\omega_1\}$ is not a zero set of $[0,\omega_1]$ | Shows that Urysohn's lemma cannot give $f^{-1}(0)=A$, which 11.5(c) compares; defines $G_\delta$ before 13.6 uses it |
+| I-4 | 11.5(b): the Lipschitz constant $1/d(A,B)$ and its sharpness, the alternative $\min(1,d(x,A)/\delta)$, and the choice-free dyadic family | The outline's "compare Lipschitz bounds" needs a statement to compare |
+| I-4 | Prerequisite problem "uniform limits and the M-test" (★, anchor `prep-uniform-limits`) and a Bridge "approximating in thirds" inserted before 11.6 | 11.6(b) needs uniform limits on a topological space; ★★★ Core problems get a Bridge |
+| I-4 | 11.6 parts: outline (a) split into (a) one step and (b) the bounded case (E4, bold, with the $[a,b]$ form and the same bound); outline (b) → (c) (E4, bold, with the $(a,b)$ form); outline (c) → (d); new (e): hypotheses and choice (closed $A$ via $\sin(1/x)$; $\mathbb R^n$- and cube-valued maps extend; $S^1$-valued maps need not, pointer to Volume II, E20; DC, none for metric $X$) | Guided-proof granularity; statements stronger than E4 |
+| I-4 | 11.7(a) adds normal ⇒ c.r. ⇒ regular (LCH ⇒ c.r. stays a forward reference to 13.3); 11.7(b) adds the converse, a general separating family $\mathcal F$ (the form 12.2 uses) and the choice-free remark; 11.7(c) adds "compact Hausdorff ⇔ closed subspace of a cube" (CT 12E prerequisite (d)) | Cross-connections to 12.2, 15.2 and the CT book |
+| I-4 | 11.8(a) proves "$X/R$ Hausdorff ⇔ $R$ closed" (the converse added) in three guided steps, with tests 3.8(a) and 3.9(e). 11.8(b) as in outline §5, plus $\mathbb{RP}^n$ through the antipodal graph; the comparison with 3.9(e) is a separate part (c) | Author's decision (2026-12-08, multiple expositions); the comparison gets its own part |
+| I-4 | Exit 11 [What closed maps preserve] ★★, anchor `exit-11`, multi-part (Part I shape): T1 and normality pass to closed images; Hausdorff, regular, c.r. do not (deleted plank); summary | Outline Exit question; the Part III exit shape is an open question (§12) |
+| I-4 | Links to Parts I–II are live (they resolve in the union with the part file); references to Chapters 12–16 and Volume II are plain text | As I-1, I-2 |
 
 ## 10. Concordance (only if numbers moved after editing)
 
@@ -493,6 +551,10 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | Choice tags for *assumed* objects: 8.8's lead now carries a tag for the existence of its nonprincipal ultrafilter (erratum S3-1), worded so that (a)–(d) are marked choice-free. Other places that assume a given ultrafilter without constructing it (8.7(b); 9B's nonprincipal points of $\beta\mathbb N$; the Bridge before 8.6) stay untagged. Is this the convention the author wants (tag where a problem's lead supplies the object through 8.3; no tag for conditional statements)? | Errata session, Parts I–II | **Resolved.** Author (2026-12-08): "We don't need to add Choice tag unless you think it helps." Done: no new tags. The 8.8 lead tag is kept, because it helps: it says that only the existence of $\mathcal U$ uses choice and that (a)–(d) are choice-free given $\mathcal U$, which 10.7's ledger needs. The S3 solution's 8.8 remark already agrees and is unchanged. Convention recorded in §0 and outline §11 item 7. |
 | 3.9(e) now proves directly that every finite CW complex is Hausdorff (erratum S1-3). Outline §5 says 11.8(b) "completes 3.9(d)". Confirm that 11.8(b) should be written as a second proof (through normality, and compared with the direct proof), as the text of 3.9(e) now promises. | Errata session, Parts I–II | **Resolved.** Author (2026-12-08): "Multiple expositions of the same thing is very instructive!" Done: outline §5 (3.9(d) and 11.8(b)) rewritten for the Chapter 11 drafter (second proof through normality, by induction on skeleta with a closed attaching relation, ending with a short comparison with 3.9(e)); register row 11.8 (§2) and §7 updated; 3.9(e) now says that 11.8(b) "compares the two"; 3.8(d)'s pointer unchanged. |
 | 5.5 (★★★) seems light for three stars: (a) and (b) are immediate from 5.4 and (c) needs one idea. It kept the rating settled in the outline (NF "harder" mark); change it? | Solutions S2 (not an erratum); errata session, Parts I–II | **Resolved.** Author (2026-12-08): "Adjust the rating if it's not complex." Done: 5.5 is ★★ (one real idea, by the style guide's definitions), in the part file, the register (§2) and the outline's NF star table. No Bridge precedes 5.5 and none is needed; it stays an Extension problem, on the skip list and off the short course. No solutions file mentions its rating; the exports file's general rule "★★★ for every NF-★ problem" needs an exception (§13). |
+| The ladder table in the Chapter 11 Definitions says, without proof, that regular spaces that are not completely regular exist (pointer: Steen and Seebach, *Counterexamples in Topology*). Nothing uses it. Keep the pointer, add a Theorem (cited) row, or drop the sentence? | I-4 | |
+| Exit shape for Part III: Exit 11 follows Part I's multi-part ★★ shape (Part III has no *Nets and Filters* Checkpoints). Use this shape for Chapters 12–16? | I-4 | |
+| 11.3 was retitled and extended by part (d), the deleted Tychonoff plank (open subspaces of normal spaces need not be normal), which the ladder table, 11.7(a) and Exit 11(b) use. Acceptable? | I-4 | |
+| T1 convention: regular, normal and completely regular include T1 (outline, Munkres); the exports E2 and E4 are stated without T1 ("separates closed sets"). Confirm. | I-4 | |
 
 ## 13. Instructions for final assembly (I-19)
 
