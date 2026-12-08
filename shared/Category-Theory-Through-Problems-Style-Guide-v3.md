@@ -43,11 +43,11 @@
 
 **Every chapter has the same skeleton:**
 
-1. `## Core proof path`: a linked bullet list of the problems on the main proof sequence, each with one sentence on what it proves and what later depends on it, plus a **Two proofs:** bullet naming that chapter's paired problems.
+1. `## Core proof path`: a linked bullet list of the problems on the main proof sequence, each with one sentence on what it proves and what later depends on it, plus, if the chapter has any Two proofs problems, a **Two proofs:** bullet naming them.
 2. **Definitions** paragraph (bold run-in head), then a **Worked example** paragraph where useful.
 3. Problems, interleaved with **Prerequisite problems**, **Background** paragraphs, and **Bridge** paragraphs. A bridge is an unnumbered warm-up that isolates the one idea the next problem needs.
 4. Occasional **Checkpoint** or **Reading gate** paragraphs.
-5. **Exit** problem connecting to later chapters.
+5. **Exit** problem connecting to later chapters, either as a bold run-in **Exit.** paragraph or under an `### Exit problem` heading.
 
 **Capstones (Chapter 12)** are independent projects. Each section opens with a **Prerequisites:** line naming chapters/problems and, for outside knowledge, exactly what is assumed. Chapter 12 opens with "Core proof paths for the capstones", one bullet per section.
 
@@ -189,7 +189,7 @@ Commands:
 common="--pdf-engine=xelatex -H header.tex -V geometry:margin=1in -V fontsize=11pt \
   -V colorlinks=true -V linkcolor=blue -f markdown-implicit_figures+raw_tex"
 pandoc book.md -o book.pdf $common -V documentclass=report --top-level-division=chapter \
-  --toc --toc-depth=1 -M title="..." -M subtitle="..." -M date="Second edition, December 2026"
+  --toc --toc-depth=1 -M title="..." -M subtitle="..." -M date="<Nth> edition, <Month Year>"
 pandoc workbook.md -o workbook.pdf $common -V documentclass=report --top-level-division=chapter \
   --toc --toc-depth=1 -M title="...: Workbook" -V header-includes='\def\doctitleshort{...: Workbook}'
 pandoc solutions.md -o solutions.pdf $common --shift-heading-level-by=-1 -V documentclass=article \
