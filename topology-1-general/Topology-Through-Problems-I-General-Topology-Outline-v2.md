@@ -195,7 +195,7 @@ State Zorn's lemma and the well-ordering theorem (both assumed). These problems 
   - (a) Attaching an $n$-cell as a pushout $X\cup_\varphi D^n$, and finite CW complexes.
   - (b) Cell structures on $S^n$ (two cells), $S^1\times S^1$, the closed orientable surface of genus $g$, and $\mathbb{RP}^n$ (one cell in each dimension).
   - (c) A finite CW complex is compact.
-  - (d) It is Hausdorff (forward reference to 11.8).
+  - (d) It is Hausdorff. *(Since the errata pass on Parts I–II, the book's 3.9(e) proves this directly, by attaching cells to a Hausdorff space and inducting on skeleta; 11.8(b) is a second proof.)*
   - (e) Characteristic maps, and the closure of a cell.
 - **Exit.** List the properties from Chapters 1–3 that a sequence-based argument proved. Which of those proofs need a metric? Part II asks what replaces sequences when there is no metric.
 
@@ -249,7 +249,7 @@ So *Nets and Filters* Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$ with th
 | 2.2 | Application: same filter, different nets | ★ | | 5.4 | Core: ultrafilters see everything | ★★ |
 | 2.3 | Application: same limits, different filters | ★ | | 5.5 | Core: compactness via ultrafilters | ★ |
 | 2.4 | Core: every filter is exactly a tail filter | ★★ | | 5.6 | Core: every net has a universal subnet | ★★★ |
-| 2.5 | Extension: a set's worth of nets | ★★★ | | 5.7 | Transfer: ultrafilters as two-valued measures | ★★ |
+| 2.5 | Extension: a set's worth of nets | ★★ (lowered from ★★★ by the author's decision of 2026-12-08, §11 item 7) | | 5.7 | Transfer: ultrafilters as two-valued measures | ★★ |
 | 3.1 | Core: recover the topology | ★ | | 5.8 | Transfer: ultralimits | ★★★ |
 | 3.2 | Core: pushforward and continuity | ★ | | 6.1 | Four proofs (I): the tube lemma | ★ |
 | 3.3 | Transfer: limits in analysis are filter limits | ★★ | | 6.2 | Four proofs (II): Alexander's subbase lemma | ★★★ |
@@ -315,7 +315,7 @@ So *Nets and Filters* Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$ with th
   - (c) Completely regular = subspace of a compact Hausdorff space.
 - **11.8 [Application: quotients by closed relations] ★★**
   - (a) A quotient of a compact Hausdorff space by a closed equivalence relation is Hausdorff: use normality and the fact that the quotient map is closed.
-  - (b) Deduce that finite CW complexes are Hausdorff (completing 3.9(d)) and that $\mathbb{RP}^n$ is Hausdorff (compare 3.8(d)).
+  - (b) **A second proof, through normality,** that finite CW complexes are Hausdorff (the book's 3.9(e) already proves it directly) and that $\mathbb{RP}^n$ is Hausdorff (compare 3.8(d)). Induct on skeleta: if $X^{k-1}$ is compact Hausdorff, the relation on $X^{k-1}\sqcup\bigsqcup_jD^k$ that attaches the cells is closed (it is built from the graph of $\varphi$ and $(\varphi\times\varphi)^{-1}(\Delta)$), so (a) applies. End with a short comparison with 3.9(e): the direct proof uses only the Hausdorff property of the previous skeleton and the radial geometry of the disk, and works for cells attached to any Hausdorff space; this proof needs compactness (for normality and a closed quotient map) but no geometry, and works for every closed equivalence relation on a compact Hausdorff space. Do not present (b) as completing 3.9; 3.9(e) and 3.8(d) already point here for a second proof (author's decision of 2026-12-08, §11 item 7).
 - **Exit.** Which of the separation properties are preserved by continuous closed surjections? (Normality is; the Hausdorff property is not.)
 
 #### Chapter 12. Metrization and paracompactness
@@ -578,3 +578,7 @@ For Chapters 4–10, the solutions agent **adapts the author's existing *Nets an
    8. 6.7 is not on the short course's skip list (it is Core and export E12).
    9. 6.6 gains a final part (e) on the Hilbert cube (product convergence), the running example of section 4. "Clearly" stays in 10.7(b), as the original *Nets and Filters* question.
    10. 4.5 keeps the *Nets and Filters* wording, with a pointer to 3.7 for first countability.
+7. **Decisions on the open questions of the errata pass on Parts I–II (2026-12-08; applied by the second author-decisions session, details in the ledger, §§0, 9, 12):**
+   1. **Choice tags on assumed objects.** No further tags are added. The tag on 8.8's lead stays, because it tells the reader that only the existence of $\mathcal U$ uses choice and that 8.8(a)–(d) are choice-free given $\mathcal U$, which the proof ledger of 10.7 needs. Leads and statements that assume a given ultrafilter (8.7(b), the nonprincipal points of 9B, the Bridge before 8.6) stay untagged.
+   2. **11.8(b) is a second proof** that finite CW complexes (and $\mathbb{RP}^n$) are Hausdorff, through normality, with a short comparison with the direct proof of 3.9(e) (section 5, 11.8(b)). The author: "Multiple expositions of the same thing is very instructive!"
+   3. **5.5 is ★★**, not ★★★: (a) and (b) are immediate from 5.4, and (c) needs one idea. It stays an Extension problem and stays on the skip list and the short course's omission list.
