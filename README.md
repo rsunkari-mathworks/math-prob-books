@@ -25,6 +25,8 @@ Each volume's **ledger** (`…-Ledger-v1.md`) is the memory between sessions: pr
 
 ## Starting a run (paste into a new Claude chat)
 
+The ready-to-paste message for every run is in `shared/Start-Messages.md`. The general form is:
+
 Use a new chat for each run, so every orchestrator starts with a lean context. Replace the bracketed part.
 
 ```text
