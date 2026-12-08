@@ -1,32 +1,33 @@
-# *Category Theory Through Problems* (v3): Description, Style Guide, and Handoff Notes
+# *Category Theory Through Problems* (v4): Description, Style Guide, and Handoff Notes
 
-*For anyone (human or agent) writing a companion book in the same series, such as the geometry and topology books. It records what the book is, how it is organized, every convention and label agreed for it, the format of the companion files, and how the PDFs were built and checked.*
+*For anyone (human or agent) writing a companion book in the same series, such as the geometry and topology books. It records what the book is, how it is organized, every convention and label agreed for it, the format of the companion files, and how the PDFs were built and checked. The file name keeps its `-v3` tag; the facts about the book reflect book v4 (December 2026).*
 
 ---
 
 ## 1. What the book is
 
-**Title:** *Category Theory Through Problems*. **Subtitle:** *A problem book for advanced undergraduates and beginning graduate students*. **Edition:** Third edition (v3), December 2026. v3 adds an algebraic-topology thread (2.9, 8.9, 11.8 and new parts 4.2(e), 5.1(d), 10.8(e), 12.23(d)) without renumbering any existing problem.
+**Title:** *Category Theory Through Problems*. **Subtitle:** *A problem book for advanced undergraduates and beginning graduate students*. **Edition:** Fourth edition (v4), December 2026. v3 added an algebraic-topology thread (2.9, 8.9, 11.8 and new parts 4.2(e), 5.1(d), 10.8(e), 12.23(d)). v4 applies six independent reviews: added guidance inside existing parts, one Background paragraph before 2.8 (anchor `prep-pasting`), part (e) of the 12D prerequisite on the sheaf property on basic opens, and some label and star changes (see §12). Neither edition renumbered any existing problem.
 
 **Thesis.** Category theory is taught as a way to solve mathematical problems, and the book's central claim is that **categorical arguments are already present throughout mathematics**. The reader proves the categorical results as a single proof sequence while several areas of mathematics develop in parallel (representation theory, commutative algebra, Galois theory, order and logic, topology, analysis and probability, combinatorics, homological algebra, algebraic topology, sheaves and affine geometry, smooth manifolds).
 
-**Signature device: Two proofs.** A familiar theorem is proved (a) traditionally, (b) categorically, then (c) compared: which hypotheses each proof used, which one transfers, and what each hides. Some pairs are deliberately cases where the traditional proof wins (Maschke 6.4, the snake lemma 6.6). Honesty about where categorical language does *not* help is part of the style.
+**Signature device: Two proofs.** A familiar theorem is proved (a) traditionally, (b) categorically, then (c) compared: which hypotheses each proof used, which one transfers, and what each hides. Some comparisons (Maschke's theorem in the Two proofs problem 6.4, and the discussion of the snake lemma in 6.6(d), a Core problem) are deliberately cases where the traditional argument is shorter. Honesty about where categorical language does *not* help is part of the style.
 
 **Audience and background.** Advanced undergraduates and beginning graduate students. Assumed: proof-writing, sets and functions, elementary linear algebra (and, for 12I only, undergraduate multivariable calculus). **Everything else is built as prerequisite problems**, assuming the reader may never have seen the topic or may have forgotten it.
 
 **Sources of scope** (problem formulations are original): Leinster, *Basic Category Theory*; Riehl, *Category Theory in Context*; Mac Lane, *Categories for the Working Mathematician*. Capstone 12I follows the rigor of Warner, *Foundations of Differentiable Manifolds and Lie Groups*.
 
-**Size.** 2 toolkit problems, 138 numbered problems, 40 prerequisite problems (7 of them marked Challenge, plus Challenge parts inside other problems), 15 Two proofs problems, 11 exit problems. PDF lengths (v3): book 87 pages, workbook 247 pages; solutions (v2) 23 pages.
+**Size.** 2 toolkit problems, 138 numbered problems, 40 prerequisite problems (8 of them marked Challenge, plus Challenge parts inside other problems), 17 Two proofs problems, 11 exit problems. PDF lengths (v4): book 90 pages, workbook 249 pages, solutions 37 pages.
 
-## 2. Files in the v2 set
+## 2. Files in the v4 set
 
 | File | Contents |
 |---|---|
-| `Category-Theory-Through-Problems-v3.md` / `.pdf` | The book |
-| `Category-Theory-Through-Problems-Hints-and-Solutions-v2.md` / `.pdf` | Companion: hints and condensed solutions (v2; the v3 additions are listed in the changes file) |
-| `Category-Theory-Through-Problems-Workbook-v3.pdf` | The book with every problem on its own page plus workspace |
+| `Category-Theory-Through-Problems-v4.md` / `.pdf` | The book |
+| `Category-Theory-Through-Problems-Hints-and-Solutions-v4.md` / `.pdf` | Companion: hints and condensed solutions (v4) |
+| `Category-Theory-Through-Problems-Workbook-v4.pdf` | The book with every problem on its own page plus workspace |
 | `Geometry-Problem-Book-Plan-v2.md` | Planning notes for the companion geometry book |
-| `Category-Theory-Through-Problems-v3-Changes.md` | What v3 changed, and the solutions entries still to be written |
+| `Category-Theory-Through-Problems-v4-Changes.md` | What v4 changed (review findings and decisions), and the solutions entries affected |
+| `Category-Theory-Through-Problems-v4-Final-Check.md` | Final consistency check of the v4 book and solutions |
 | `Topology-Through-Problems-I-General-Topology-Outline-v2.md`, `Topology-Through-Problems-II-Algebraic-Topology-Outline-v1.md` | Outlines and drafting briefs for the two-volume topology companion |
 | `Topology-Through-Problems-Agent-Prompts-v1.md`, `Category-Theory-Through-Problems-Review-Prompts-v3.md` | Paste-ready agent prompts with attachment lists |
 
@@ -34,7 +35,7 @@
 
 ## 3. Structure of the book
 
-**Front matter, in order:** Introduction (goal; *Two proofs of the same theorem* with a miniature example on page one; structure and labels; difficulty scale; where hints live; roadmap by part; four running examples; strand table; prerequisite index), How to use this book (starting background, conventions), Reading routes, Contents.
+**Front matter, in order:** Introduction (goal; *Two proofs of the same theorem* with a miniature example on page one; structure and labels; difficulty scale; where hints live; roadmap by part; five running examples; strand table; prerequisite index), How to use this book (starting background, conventions), Reading routes, Contents.
 
 **Body:** Opening toolkit (T1, T2), Chapters 1–11, Chapter 12 (capstones 12A–12I).
 
@@ -95,11 +96,11 @@ Companion books may add labels for their own signature devices and must define t
 
 **Challenge prerequisites** prove genuinely hard background theorems (Urysohn, the Nullstellensatz over ℂ, the universal cover, the inverse function theorem, partitions of unity, ...). The header carries the tag, e.g. `**Prerequisite problem: the inverse function theorem (Challenge ★★★).**`. The introduction tells the reader they may use the result and return to the proof later. The solutions file gives an outline proof for each.
 
-**Theorem (cited):** used only when a result needs more machinery than the book develops. It is written inline as `**Theorem (cited)** (Name; Author, *Title*, section): statement.` and listed in the back-matter *Cited theorems* table. **Policy agreed with the author: prove everything possible as (prerequisite) problems; cite only as a last resort.** The current cited list: Zorn's lemma (as an axiom); the Nullstellensatz for general algebraically closed fields; Freyd–Mitchell; Mac Lane coherence with units; compactly generated spaces are cartesian closed; sheaves on a basis and scheme gluing facts; infinite Stone duality; the hairy ball theorem; de Rham's comparison theorem.
+**Theorem (cited):** used only when a result needs more machinery than the book develops. It is written inline as `**Theorem (cited)** (Name; Author, *Title*, section): statement.` and listed in the back-matter *Cited theorems* table. **Policy agreed with the author: prove everything possible as (prerequisite) problems; cite only as a last resort.** The current cited list: Zorn's lemma (as an axiom); the fundamental theorem of algebra; the Nullstellensatz for general algebraically closed fields; Freyd–Mitchell; Mac Lane coherence with units; compactly generated spaces are cartesian closed; sheaves on a basis and scheme gluing facts; infinite Stone duality; the hairy ball theorem; de Rham's comparison theorem.
 
 **Numbering:** problems are numbered `chapter.n` consecutively within each chapter. New problems are **inserted where they belong**, with renumbering, not appended. The solutions file carries a concordance table mapping previous to current numbers.
 
-**Anchors:** HTML anchors `<a id="..."></a>` on their own line before each item, with a blank line after: `problem-C-N`, `prep-<slug>`, `toolkit-<slug>`, `chapter-N` (`chapter-0` for the toolkit), `section-12a` … `section-12i`, `cited-theorems`, `pattern-atlas`, `notation-index`. Cross-references use `[text](#anchor)`, and every link must resolve.
+**Anchors:** HTML anchors `<a id="..."></a>` on their own line before each item, with a blank line after: `problem-C-N`, `prep-<slug>` (also used on some Background paragraphs, e.g. `prep-groups`, `prep-characteristic`, `prep-pasting`), `toolkit-<slug>`, `chapter-N` (`chapter-0` for the toolkit), `section-12a` … `section-12i`, `cited-theorems`, `pattern-atlas`, `notation-index`. Cross-references use `[text](#anchor)`, and every link must resolve.
 
 ## 5. Mathematical conventions
 
@@ -108,7 +109,7 @@ Companion books may add labels for their own signature devices and must define t
 - Rings have units and ring maps preserve them; problems about commutative rings include the zero ring. Modules are left modules unless stated. Full subcategories inherit all maps.
 - Set theory with choice, used as **Zorn's lemma** (stated in the opening toolkit).
 - Universal properties are always proved in both directions: existence of the map and its uniqueness.
-- Notation (see the book's notation index): $\mathcal C(A,B)$, $\mathcal C^{op}$, $BG$, $k[X]$, $k[G]$, $V^G$, $V_G$, $\operatorname{el}F$, $(S\downarrow T)$, $y$ for Yoneda, $\Delta$, $L\dashv R$ with $\eta,\varepsilon$, $\operatorname{Ind}/\operatorname{Res}/\operatorname{Coind}$, $T^{-1}M$, $L^H$, $\operatorname{Aut}(L/K)$, $(T,\eta,\mu)$ and $\mathcal C^T$, $\int_a$ and $\int^a$, $\operatorname{Lan}_J$, $\operatorname{Ran}_J$, $\operatorname{Spec}A$, $D(f)$, $A_{\mathfrak p}$, $\beta X$, $\widehat A$ (hat-sets of ultrafilters, or the character group, depending on context), $\Pi_1(X)$, $\pi_1(X,x)$, $C^\infty_M$, $\mathfrak m_p$, $T_pM$, $TM$, $\Gamma(E)$, $\Omega^k$, $H^k_{dR}$.
+- Notation (see the book's notation index): $\mathcal C(A,B)$, $\mathcal C^{op}$, $BG$, $k[X]$, $k[G]$, $V^G$, $V_G$, $\operatorname{el}F$, $(S\downarrow T)$, $y$ for Yoneda, $\Delta$, $L\dashv R$ with $\eta,\varepsilon$, $\operatorname{Ind}/\operatorname{Res}/\operatorname{Coind}$, $T^{-1}M$, $L^H$, $\operatorname{Aut}(L/K)$, $(T,\eta,\mu)$ and $\mathcal C^T$, $\int_a$ and $\int^a$, $\operatorname{Lan}_J$, $\operatorname{Ran}_J$, $\operatorname{Spec}A$, $D(f)$, $A_{\mathfrak p}$, $\beta X$, $\widehat A$ (presheaves on $A$, hat-sets of ultrafilters, or the character group, depending on context), $\Pi_1(X)$, $\pi_1(X,x)$, $C^\infty_M$, $\mathfrak m_p$, $T_pM$, $TM$, $\Gamma(E)$, $\Omega^k$, $H^k_{dR}$.
 - Math is written in LaTeX with `$...$` and `$$...$$`, using standard amsmath/amssymb commands only (`\operatorname`, `\rightrightarrows`, `\xrightarrow`, `\varprojlim`, `\dashv`, `\widehat`).
 
 ## 6. Writing style
@@ -311,7 +312,7 @@ Problem titles show the label, title, and difficulty. Prerequisite problems appe
   - Prerequisite: splitting fields and Galois extensions ★★★
   - Prerequisite: Hilbert's Nullstellensatz over $\mathbb C$ ★★★ (Challenge)
   - Problem 5.8 [Two proofs: the fundamental theorem of Galois theory] ★★★
-  - Prerequisite: metric spaces and completeness ★
+  - Prerequisite: metric spaces and completeness ★★
   - Problem 5.9 [Transfer: completion is a reflection] ★★★
   - Problem 5.10 [Extension: an adjoint existence proof] ★★★
 
@@ -382,7 +383,7 @@ Problem titles show the label, title, and difficulty. Prerequisite problems appe
   - Problem 11.3 [Transfer: induction and coinduction without scalars] ★★★
   - Problem 11.4 [Transfer: boundary data] ★★
   - Problem 11.5 [Extension: coend formula] ★★★
-  - Problem 11.6 [Extension: density] ★★★
+  - Problem 11.6 [Core: density] ★★★
   - Problem 11.7 [Core: recover an adjoint as a Kan extension] ★★★
   - Problem 11.8 [Extension: geometric realization and singular sets] ★★★
 
@@ -437,10 +438,10 @@ Problem titles show the label, title, and difficulty. Prerequisite problems appe
   - Prerequisite: the inverse function theorem ★★★ (Challenge)
   - Prerequisite: smooth manifolds and smooth maps ★★
   - Prerequisite: Hadamard's lemma ★★
-  - Prerequisite: partitions of unity ★★★
+  - Prerequisite: partitions of unity ★★★ (Challenge)
   - Prerequisite: compact manifolds embed in Euclidean space ★★★
-  - Prerequisite: vector bundles ★★
-  - Prerequisite: differential forms ★★
+  - Prerequisite: vector bundles ★★★
+  - Prerequisite: differential forms ★★★
   - Prerequisite: the Poincaré lemma and homotopy invariance ★★★ (Challenge)
   - Problem 12.26 [Manifolds as locally ringed spaces] ★★
   - Problem 12.27 [Transfer: points are characters] ★★★
