@@ -2,7 +2,7 @@
 
 *The shared memory between agent sessions. Every drafting, editing and errata agent reads this file first and returns an updated copy before finishing. Keep the file name; the updated copy replaces the previous one. Do not delete rows: mark them as moved or removed, with a reason.*
 
-**Last updated by:** Session I-1 (toolkit and Chapters 1–3, drafting), 2026-12-08
+**Last updated by:** Session I-2 (Part II, Chapters 4–10, drafting from *Nets and Filters* v2), 2026-12-08. Previous: Session I-1 (toolkit and Chapters 1–3, drafting), 2026-12-08
 
 ## 1. Status by chapter
 
@@ -12,13 +12,13 @@
 | 1 | drafted (I-1) | | | |
 | 2 | drafted (I-1) | | | |
 | 3 | drafted (I-1) | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
-| 9 | | | | |
-| 10 | | | | |
+| 4 | drafted (I-2) | | | |
+| 5 | drafted (I-2) | | | |
+| 6 | drafted (I-2) | | | |
+| 7 | drafted (I-2) | | | |
+| 8 | drafted (I-2) | | | |
+| 9 | drafted (I-2) | | | |
+| 10 | drafted (I-2) | | | |
 | 11 | | | | |
 | 12 | | | | |
 | 13 | | | | |
@@ -58,62 +58,69 @@ Pre-filled from the outline with status *planned*. Prerequisite problems appear 
 | 3.8 | problem-3-8 | Application: recognizing quotients by compactness | ★★ | $[0,1]/\{0\sim1\}\cong S^1$; $D^n/S^{n-1}\cong S^n$; torus; $\mathbb{RP}^n$ compact Hausdorff, $\mathbb{RP}^1\cong S^1$ | drafted |
 | 3.9 | problem-3-9 | Core: cell complexes | ★★ | Attaching cells, finite CW complexes; compact; characteristic maps; structures on $S^n$, torus, $M_g$, $\mathbb{RP}^n$; Hausdorff forward to 11.8 | drafted |
 | Exit 3 | exit-3 | What sequences proved | ★★ | Which sequence proofs need a metric; cocountable topology defeats sequences | drafted |
-| 4.1 | problem-4-1 | Core: where sequences fail (NF 1.1) | ★ | | planned |
-| 4.2 | problem-4-2 | Core: nets detect closure (NF 1.2) | ★★ | | planned |
-| 4.3 | problem-4-3 | Core: nets detect continuity (NF 1.3) | ★ | | planned |
-| 4.4 | problem-4-4 | Transfer: a sequence test gives the wrong answer (NF 1.4) | ★★ | | planned |
-| 4.5 | problem-4-5 | Core: where sequences suffice (NF 1.5) | ★ | | planned |
-| 4.6 | problem-4-6 | Transfer: a point at the end of a long line (NF 1.6) | ★★ | | planned |
-| 4.7 | problem-4-7 | Transfer: unordered sums (NF 1.7) | ★★ | | planned |
-| 5.1 | problem-5-1 | Core: bases and tails (NF 2.1) | ★ | | planned |
-| 5.2 | problem-5-2 | Application: same filter, different nets (NF 2.2) | ★ | | planned |
-| 5.3 | problem-5-3 | Application: same limits, different filters (NF 2.3) | ★ | | planned |
-| 5.4 | problem-5-4 | Core: every filter is exactly a tail filter (NF 2.4) | ★★ | | planned |
-| 5.5 | problem-5-5 | Extension: a set's worth of nets (NF 2.5) | ★★★ | | planned |
-| 6.1 | problem-6-1 | Core: recover the topology (NF 3.1) | ★ | | planned |
-| 6.2 | problem-6-2 | Core: pushforward and continuity (NF 3.2) | ★ | | planned |
-| 6.3 | problem-6-3 | Transfer: limits in analysis are filter limits (NF 3.3) | ★★ | | planned |
-| 6.4 | problem-6-4 | Core: closure (NF 3.4) | ★ | | planned |
-| 6.5 | problem-6-5 | Core: uniqueness and separation (NF 3.5) | ★★ | | planned |
-| 6.6 | problem-6-6 | Core: product convergence (NF 3.6) | ★★ | | planned |
-| 6.7 | problem-6-7 | Three proofs and Core: initial topologies (NF 3.7) | ★★ | | planned |
-| 7.1 | problem-7-1 | Core: clustering is possible refinement (NF 4.1) | ★★ | | planned |
-| 7.2 | problem-7-2 | Core: from frequent visits to a convergent subnet (NF 4.2) | ★★ | | planned |
-| 7.3 | problem-7-3 | Core: subnets are refinements (NF 4.3) | ★★★ | | planned |
-| 7.4 | problem-7-4 | Core: four faces of compactness (NF 4.4) | ★★ | | planned |
-| 7.5 | problem-7-5 | Three proofs: closed projections (NF 4.5) | ★★ | | planned |
-| 7.6 | problem-7-6 | Extension: closed projections force compactness (NF 4.6) | ★★★ | | planned |
-| 7.7 | problem-7-7 | Three proofs: continuous images (NF 4.7) | ★★ | | planned |
-| 7.8 | problem-7-8 | Transfer: sequentially compact but not compact (NF 4.8) | ★★★ | | planned |
-| 7.9 | problem-7-9 | Three proofs: classical compactness facts (NF 4.9) | ★★ | | planned |
-| 7.10 | problem-7-10 | Three proofs: the unit interval (NF 4.10) | ★★ | | planned |
-| 8.1 | problem-8-1 | Core: the dichotomy (NF 5.1) | ★ | | planned |
-| 8.2 | problem-8-2 | Core: pushforwards, ultranets, and limits (NF 5.2) | ★★ | | planned |
-| 8.3 | problem-8-3 | Core: the ultrafilter lemma (NF 5.3) | ★★ | | planned |
-| 8.4 | problem-8-4 | Core: ultrafilters see everything (NF 5.4) | ★★ | | planned |
-| 8.5 | problem-8-5 | Core: compactness via ultrafilters (NF 5.5) | ★ | | planned |
-| 8.6 | problem-8-6 | Core: every net has a universal subnet (NF 5.6) | ★★★ | | planned |
-| 8.7 | problem-8-7 | Transfer: ultrafilters as two-valued measures (NF 5.7) | ★★ | | planned |
-| 8.8 | problem-8-8 | Transfer: ultralimits (NF 5.8) | ★★★ | | planned |
-| 9.1 | problem-9-1 | Four proofs (I): the tube lemma (NF 6.1) | ★ | | planned |
-| 9.2 | problem-9-2 | Four proofs (II): Alexander's subbase lemma (NF 6.2) | ★★★ | | planned |
-| 9.3 | problem-9-3 | Core and Four proofs (III): ultrafilters (NF 6.3) | ★★ | | planned |
-| 9.4 | problem-9-4 | Four proofs (IV): universal nets (NF 6.4) | ★★ | | planned |
-| 9.5 | problem-9-5 | Extension: Tychonoff implies choice (NF 6.5) | ★★★ | | planned |
-| 9.6 | problem-9-6 | Core: topology and the original points (NF 6.6) | ★ | | planned |
-| 9.7 | problem-9-7 | Core: an ultrafilter of ultrafilters (NF 6.7) | ★★ | | planned |
-| 9.8 | problem-9-8 | Two proofs: $\beta D$ inside a cube (NF 6.8) | ★★★ | | planned |
-| 9.9 | problem-9-9 | Core: the extension property (NF 6.9) | ★★ | | planned |
-| 9.10 | problem-9-10 | Transfer: compact but not sequentially compact (NF 6.10) | ★★ | | planned |
-| 9.11 | problem-9-11 | Transfer: ultralimits as extensions (NF 6.11) | ★★★ | | planned |
-| 10.1 | problem-10-1 | Core: Cauchy filters (NF 7.1) | ★ | | planned |
-| 10.2 | problem-10-2 | Core: completeness (NF 7.2) | ★★ | | planned |
-| 10.3 | problem-10-3 | Transfer: Riemann sums as a net (NF 7.3) | ★★ | | planned |
-| 10.4 | problem-10-4 | Core: from convergence to topology (NF 7.4) | ★★ | | planned |
-| 10.5 | problem-10-5 | Extension: almost-everywhere convergence is not topological (NF 7.5) | ★★★ | | planned |
-| 10.6 | problem-10-6 | the dictionary (NF E.1) | ★ | | planned |
-| 10.7 | problem-10-7 | the proof ledger (NF E.2) | ★★ | | planned |
-| 10.8 | problem-10-8 | nets are not redundant (NF E.3) | ★★ | | planned |
+| 4.1 | problem-4-1 | Core: where sequences fail (NF 1.1) | ★ | $\{0,1\}^I$, $I$ uncountable: $\mathbf 1\in\overline A$ (finite supports), no sequence from $A$ reaches it, the net $\mathbf 1_F$ does | drafted |
+| 4.2 | problem-4-2 | Core: nets detect closure (NF 1.2) | ★★ | $p\in\overline A$ iff a net in $A$ converges to $p$; choice-free net on pairs $(U,a)$; split into (a)–(c) | drafted |
+| 4.3 | problem-4-3 | Core: nets detect continuity (NF 1.3) | ★ | Continuity iff preservation of net limits; (b) via 4.2 and 1.3(a)(iv) | drafted |
+| 4.4 | problem-4-4 | Transfer: a sequence test gives the wrong answer (NF 1.4) | ★★ | Countable-support set $S$ sequentially closed, not closed; sequentially open topology; two topologies, same convergent sequences | drafted |
+| 4.5 | problem-4-5 | Core: where sequences suffice (NF 1.5) | ★ | Countable neighborhood base (recalled): sequences detect closure and continuity; (d) recalls 3.7(a); $\mathbf 1$ has no countable base | drafted |
+| 4.6 | problem-4-6 | Transfer: a point at the end of a long line (NF 1.6) | ★★ | $\omega_1\in\overline{[0,\omega_1)}$, no sequence reaches it, the identity net does | drafted |
+| 4.7 | problem-4-7 | Transfer: unordered sums (NF 1.7) | ★★ | Summable families: sup criterion, countable support, absolute summability *(Harder.)*, $(-1)^n/n$, series as a subnet. Cited by Analysis Book I as NF 1.7 | drafted |
+| Exit 4 | exit-4 | What the proofs used | ★ | List the eventual-membership facts the proofs of 4.2–4.3 used (one line) | drafted |
+| 5.1 | problem-5-1 | Core: bases and tails (NF 2.1) | ★ | Filter bases generate filters; tails generate the tail filter | drafted |
+| 5.2 | problem-5-2 | Application: same filter, different nets (NF 2.2) | ★ | $1/n$ and its doubled version: same tail filter; membership tests | drafted |
+| 5.3 | problem-5-3 | Application: same limits, different filters (NF 2.3) | ★ | $0$ and $1/n$: same limits, different tail filters; split into (a)–(b) | drafted |
+| 5.4 | problem-5-4 | Core: every filter is exactly a tail filter (NF 2.4) | ★★ | Net on pairs $(B,b)$; tails are the members; filters = tail filters | drafted |
+| 5.5 | problem-5-5 | Extension: a set's worth of nets (NF 2.5) | ★★★ | Filters form a set, nets do not | drafted |
+| Exit 5 | exit-5 | The neighborhood filter as a tail filter | ★ | $\mathcal N(p)$ via 5.4, compared with 4.2(b) for $A=X$ | drafted |
+| 6.1 | problem-6-1 | Core: recover the topology (NF 3.1) | ★ | $\mathcal N(p)$ smallest filter converging to $p$; nets vs tail filters; convergence determines the topology | drafted |
+| 6.2 | problem-6-2 | Core: pushforward and continuity (NF 3.2) | ★ | Pushforward functorial and compatible with tail filters; continuity iff preservation of filter limits | drafted |
+| 6.3 | problem-6-3 | Transfer: limits in analysis are filter limits (NF 3.3) | ★★ | Punctured neighborhood filter; $\varepsilon$–$\delta$, one-sided, at infinity, sequences; composition of limits; countable bases and Heine's criterion | drafted |
+| 6.4 | problem-6-4 | Core: closure (NF 3.4) | ★ | $p\in\overline A$ iff a filter containing $A$ converges to $p$; split into (a)–(b) | drafted |
+| 6.5 | problem-6-5 | Core: uniqueness and separation (NF 3.5) | ★★ | Hausdorff iff unique filter limits; indiscrete; cofinite (T1 recalled from 1.6(c)) | drafted |
+| 6.6 | problem-6-6 | Core: product convergence (NF 3.6) | ★★ | Filter converges in a product iff coordinatewise; nets; where finiteness is used; box topology fails; split into (a)–(d) | drafted |
+| 6.7 | problem-6-7 | Three proofs and Core: initial topologies (NF 3.7) | ★★ | (a) filters **and nets** converge in an initial topology iff images do (E12 second half); universal property by filters and nets vs 2.1(b) | drafted |
+| Exit 6 | exit-6 | Limits are not enough | ★ | Tail filter of $0,1,0,1,\dots$: no limit, refined by filters converging to $0$ and to $1$ | drafted |
+| 7.1 | problem-7-1 | Core: clustering is possible refinement (NF 4.1) | ★★ | Cluster points of nets and filters; $\bigcap\overline B$; cluster point iff a refinement converges | drafted |
+| 7.2 | problem-7-2 | Core: from frequent visits to a convergent subnet (NF 4.2) | ★★ | Subnets refine; triples $(d,U,e)$ give a convergent subnet | drafted |
+| 7.3 | problem-7-3 | Core: subnets are refinements (NF 4.3) | ★★★ | Triples $(B,d,e)$: tail filters of subnets = refinements of the tail filter; three conventions; non-subsequence subnet. Bridge before it | drafted |
+| 7.4 | problem-7-4 | Core: four faces of compactness (NF 4.4) | ★★ | Compact ⇔ closed FIP ⇔ filters cluster ⇔ nets have convergent subnets; guided parts (a)–(c) added | drafted |
+| 7.5 | problem-7-5 | Three proofs: closed projections (NF 4.5) | ★★ | $\pi_X:X\times K\to X$ closed: nets, filters, tube lemma recalled (3.5(a)) | drafted |
+| 7.6 | problem-7-6 | Extension: closed projections force compactness (NF 4.6) | ★★★ | Kuratowski–Mrówka via the space $K\cup\{\infty\}$ built from a filter | drafted |
+| 7.7 | problem-7-7 | Three proofs: continuous images (NF 4.7) | ★★ | Filter proof, net proof (choice of preimages), traditional = 3.4(a) | drafted |
+| 7.8 | problem-7-8 | Transfer: sequentially compact but not compact (NF 4.8) | ★★★ | $[0,\omega_1)$ sequentially compact, not compact; $[0,\omega_1]$ compact two ways; the tail filter of $[0,\omega_1)$ | drafted |
+| 7.9 | problem-7-9 | Three proofs: classical compactness facts (NF 4.9) | ★★ | Closed subsets, compact subsets of Hausdorff, closed maps, bijections: nets and filters; traditional recalled from 3.4(a),(c) | drafted |
+| 7.10 | problem-7-10 | Three proofs: the unit interval (NF 4.10) | ★★ | $[0,1]$ compact: traditional = 3.5(c) recalled; infimum for filters; lim sup for nets | drafted |
+| Exit 7 | exit-7 | Filters on two points | ★ | All filters on $\{0,1\}$; the maximal ones and their limits | drafted |
+| 8.1 | problem-8-1 | Core: the dichotomy (NF 5.1) | ★ | Ultrafilter iff contains $B$ or complement; principal ultrafilters; finite set forces principal | drafted |
+| 8.2 | problem-8-2 | Core: pushforwards, ultranets, and limits (NF 5.2) | ★★ | Pushforward of ultrafilter; ultranet iff ultrafilter tails; cluster point is limit, two ways | drafted |
+| 8.3 | problem-8-3 | Core: the ultrafilter lemma (NF 5.3) | ★★ | Zorn, empty chain; nonprincipal ultrafilters on infinite sets | drafted |
+| 8.4 | problem-8-4 | Core: ultrafilters see everything (NF 5.4) | ★★ | Filter = intersection of its ultrafilters; convergence and clustering via ultrafilters; ultrafilter convergence determines topology | drafted |
+| 8.5 | problem-8-5 | Core: compactness via ultrafilters (NF 5.5) | ★ | Compact iff every ultrafilter converges; split into (a)–(b) | drafted |
+| 8.6 | problem-8-6 | Core: every net has a universal subnet (NF 5.6) | ★★★ | Via 8.3, 7.3, 8.2; compactness by universal nets; nets alone stall. Bridge before it | drafted |
+| 8.7 | problem-8-7 | Transfer: ultrafilters as two-valued measures (NF 5.7) | ★★ | Bijection with two-valued finitely additive measures; nonprincipal not countably additive | drafted |
+| 8.8 | problem-8-8 | Transfer: ultralimits (NF 5.8) | ★★★ | $\lim_{\mathcal U}$ exists, unique, linear, multiplicative; $(-1)^n$; shift; subsequential limits *(Harder.)* | drafted |
+| Exit 8 | exit-8 | A product of two compact spaces, by ultrafilters | ★ | $X\times K$ compact via 8.5 and 6.6 | drafted |
+| 9.1 | problem-9-1 | Four proofs (I): the tube lemma (NF 6.1) | ★ | (a)–(b) recall 3.5(b); (c) why it does not extend to infinite products | drafted |
+| 9.2 | problem-9-2 | Four proofs (II): Alexander's subbase lemma (NF 6.2) | ★★★ | Alexander's lemma by Zorn; Tychonoff from cylinders; uses of choice | drafted |
+| 9.3 | problem-9-3 | Core and Four proofs (III): ultrafilters (NF 6.3) | ★★ | **Tychonoff's theorem (E11)**; one ultrafilter, coordinate limits, 6.6 and 8.5; empty products; Hausdorff case; split into (a)–(c) | drafted |
+| 9.4 | problem-9-4 | Four proofs (IV): universal nets (NF 6.4) | ★★ | Tychonoff via 8.6 and 7.4(iv); comparison of 9.1–9.4 | drafted |
+| 9.5 | problem-9-5 | Extension: Tychonoff implies choice (NF 6.5) | ★★★ | Kelley: $Y_i=X_i\cup\{\star_i\}$, FIP of $\pi_i^{-1}(X_i)$ | drafted |
+| 9.6 | problem-9-6 | Core: topology and the original points (NF 6.6) | ★ | Hats: clopen basis, $\beta D$ Hausdorff, $D$ densely embedded | drafted |
+| 9.7 | problem-9-7 | Core: an ultrafilter of ultrafilters (NF 6.7) | ★★ | $\mathcal W\to\mathcal U$; $\beta D$ compact without Tychonoff; split into (a)–(b) | drafted |
+| 9.8 | problem-9-8 | Two proofs: $\beta D$ inside a cube (NF 6.8) | ★★★ | Embedding in $\{0,1\}^{\mathcal P(D)}$, closed image, compactness via Tychonoff vs 9.7 | drafted |
+| 9.9 | problem-9-9 | Core: the extension property (NF 6.9) | ★★ | $\bar f(\mathcal U)=\lim f_*\mathcal U$; continuity via 3.4(b); uniqueness by density and by nets; Stone–Čech of $D$ | drafted |
+| 9.10 | problem-9-10 | Transfer: compact but not sequentially compact (NF 6.10) | ★★ | $(e_n)$ in $\beta\mathbb N$: no convergent subsequence, a convergent subnet | drafted |
+| 9.11 | problem-9-11 | Transfer: ultralimits as extensions (NF 6.11) | ★★★ | $\bar x(\mathcal U)=\lim_{\mathcal U}x_n$; bounded sequences ≅ $C(\beta\mathbb N)$ as rings *(Harder.)* | drafted |
+| Exit 9 | exit-9 | Three roles of filters | ★ | Locate the three roles in Chapters 5–9 and the fourth in Chapter 10 | drafted |
+| 10.1 | problem-10-1 | Core: Cauchy filters (NF 7.1) | ★ | Cauchy nets vs tail filters; convergent ⇒ Cauchy; Cauchy + cluster point ⇒ convergent | drafted |
+| 10.2 | problem-10-2 | Core: completeness (NF 7.2) | ★★ | Completeness by sequences, filters, nets; guided parts (a)–(c) added | drafted |
+| 10.3 | problem-10-3 | Transfer: Riemann sums as a net (NF 7.3) | ★★ | Refinement preorder directed, not partial; Cauchy net of Riemann sums; mesh preorder, same limit | drafted |
+| 10.4 | problem-10-4 | Core: from convergence to topology (NF 7.4) | ★★ | Convergence spaces; open sets of a convergence; topological iff coincides with $\tau$ | drafted |
+| 10.5 | problem-10-5 | Extension: almost-everywhere convergence is not topological (NF 7.5) | ★★★ | Subsequence principle; typewriter sequence; no a.e. topology. Null sets defined in a Background paragraph. Cited by Analysis Book I as NF 7.5 | drafted |
+| 10.6 | problem-10-6 | The dictionary (NF E.1) | ★ | Complete the dictionary; which rows are more than translations | drafted |
+| 10.7 | problem-10-7 | The proof ledger (NF E.2) | ★★ | Ledger of what each multiple proof used | drafted |
+| 10.8 | problem-10-8 | Nets are not redundant (NF E.3) | ★★ | Essay: when nets, when covers, why filters | drafted |
+| Exit 10 | exit-10 | Cauchy filters without diameters | ★ | Cauchy filters via $\varepsilon$-small sets $B\times B\subseteq\{\rho<\varepsilon\}$, the form used in Chapter 16 | drafted |
 | 11.1 | problem-11-1 | Core: how separation axioms behave | ★★ | | planned |
 | 11.2 | problem-11-2 | Core: which spaces are normal | ★★ | | planned |
 | 11.3 | problem-11-3 | Extension: products need not be normal | ★★★ | | planned |
@@ -166,8 +173,8 @@ Pre-filled from the outline with status *planned*. Prerequisite problems appear 
 | E8 Exhaustion by compacts, explicit for open $\Omega\subseteq\mathbb R^d$ and for open $\Omega\subseteq\mathbb C$ | 13.5(b), (c) | | | I.2 (Problem 2.5), I.5, II.9 |
 | E9 Compact convergence metrizable; equals compact-open | 14.1, 14.2 | | | II.9 |
 | E10 General Ascoli (Munkres 47.1), with Lemmas A and B | 14.4, 14.5 | | | I.2, II.9 |
-| E11 Tychonoff | 9.3 (9.1–9.4) | | | I.2, III.16 |
-| E12 Initial topologies: universal property; nets and filters | 2.1, 6.7 | First half: 2.1(b) (universal property), 2.1(d) (subspace and product as special cases), 2.1(a) (construction). Second half 6.7(a) pending | I-1 (provisional; I-3 to confirm) | III.16 |
+| E11 Tychonoff | 9.3 (9.1–9.4) | 9.3 (statement in bold: every product of compact spaces is compact; empty products handled in 9.3(b)); other proofs 9.1 (finite, = 3.5(b)), 9.2, 9.4 | I-2 (provisional; I-3 to confirm) | I.2, III.16 |
+| E12 Initial topologies: universal property; nets and filters | 2.1, 6.7 | First half: 2.1(b) (universal property), 2.1(d) (subspace and product as special cases), 2.1(a) (construction). Second half: 6.7(a), proved for filters **and nets** (net form added by I-2 so that the export holds as stated) | I-1, I-2 (provisional; I-3 to confirm) | III.16 |
 | E13 Polygonal path-connectedness; components in locally path-connected spaces | 3.3, 3.2(c) | 3.3(a) (proved for normed spaces, stronger than required); 3.2(c) | I-1 (provisional; I-3 to confirm) | II.7 |
 | E14 Stone–Čech for Tychonoff spaces; $C(\beta\mathbb N)\cong\ell^\infty$ | 15.2, 15.4 | | | III.14 |
 | E15 Uniform spaces (definitions, uniform continuity, uniform equicontinuity, Cauchy filters, completion, the entourage lemma) | 16.1–16.5 (lemma: 16.2) | | | optional |
@@ -175,6 +182,19 @@ Pre-filled from the outline with status *planned*. Prerequisite problems appear 
 ## 4. *Nets and Filters* numbering map
 
 NF Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$, same order. NF 0.1 → 2.2, 0.2 → 3.4, 0.3 → T2, 0.4 → T1, 0.5 → T3, 0.6 → 1.5; NF E.1–E.3 → 10.6–10.8. Record here any deviation made during conversion. I-1: NF 0.1 → 2.2, 0.2 → 3.4, 0.3 → T2, 0.4 → T1, 0.5 → T3 (+ new part (d)), 0.6 → 1.5 (generalized; + parts (c), (d)) as planned; content kept, wording adapted to house format. The complete map is published in `Topology-I-Exports-v1.md` by session I-3 (the analysis series cites *Nets and Filters* 1.7 and 7.5, which become 4.7 and 10.5).
+
+I-2: Parts 1–7 and the Epilogue mapped exactly as planned (NF 1.1–1.7 → 4.1–4.7, 2.1–2.5 → 5.1–5.5, 3.1–3.7 → 6.1–6.7, 4.1–4.10 → 7.1–7.10, 5.1–5.8 → 8.1–8.8, 6.1–6.11 → 9.1–9.11, 7.1–7.5 → 10.1–10.5, E.1–E.3 → 10.6–10.8). No problem moved. Deviations at the level of parts and sub-references, for the published map:
+
+| NF reference | Here | Note |
+|---|---|---|
+| 0.1(c) | 2.2(c) for products; 2.1(b) for initial topologies | NF 3.7(d) and the three-proofs table now cite 2.1(b), the traditional proof of the general case |
+| 0.2(a), (b), (c) | 3.4(a) | Part I merged them into one part |
+| 0.2(d) | **3.4(b)** | The outline's example "0.2(d) → 3.4(d)" is wrong: 3.4(d) is the extreme value theorem |
+| 0.5, 0.6 | T3, 1.5 | as planned |
+| 1.2, 1.3, 2.3, 3.4, 3.6, 4.4, 5.5, 6.3, 6.7, 7.2, E.1, E.3 (no lettered parts in NF) | 4.2(a)–(c), 4.3(a)–(b), 5.3(a)–(b), 6.4(a)–(b), 6.6(a)–(d), 7.4(a)–(c), 8.5(a)–(b), 9.3(a)–(c), 9.7(a)–(b), 10.2(a)–(c), 10.6(a)–(b), 10.8(a)–(c) | NF statement kept as the lead (or split at sentence boundaries); guided parts added where needed. 7.4 keeps the roman (i)–(iv), so "4.4(iii)" → "7.4(iii)" is stable |
+| 3.7(a) | 6.7(a), now also stating the net version | export E12 requires nets and filters |
+| E.2 items 1–5 | 10.7(a) items 1–5; questions in 10.7(b) | |
+
 
 ## 5. Definitions register
 
@@ -195,6 +215,28 @@ NF Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$, same order. NF 0.1 → 2.
 | $\mathbb{RP}^n$ | 3.8(d) |  |
 | attaching a cell, finite CW complex, skeleton $X^k$, characteristic map, open cell, $M_g$ | 3.9 |  |
 | cocountable topology | Exit 3(c) |  |
+| preorder, directed set, net, eventually in, net convergence | Ch. 4 Definitions | sequences are nets indexed by $\mathbb N$ |
+| support (of a point of $\{0,1\}^I$) | 4.1 |  |
+| sequentially open | 4.4(b) |  |
+| countable neighborhood base, continuous at $p$ | recalled in 4.5 (Ch. 1, 3.7) | not redefined (resolves I-1 open question) |
+| summable family, sum | 4.7 |  |
+| filter (proper), filter base, generated filter, tail $T_d$, tail filter, principal filter, cofinite (Fréchet) filter | Ch. 5 Definitions, 5.1(a) | "filter" always proper |
+| refines, finer, strict refinement | Why nets and filters (Conventions) |  |
+| neighborhood filter $\mathcal N(p)$, filter convergence, pushforward | Ch. 6 Definitions |  |
+| punctured neighborhood filter, $\lim_{x\to a}$ as a filter limit | 6.3 |  |
+| frequently in, cluster point (net, filter), subnet (Kelley; Willard; Aarnes–Andenæs) | Ch. 7 Definitions |  |
+| finite intersection property (FIP) | 7.4 |  |
+| lim sup of a net | 7.10(c) |  |
+| ultrafilter, ultranet / universal net, principal ultrafilter | Ch. 8 Definitions |  |
+| two-valued measure | 8.7 |  |
+| $\mathcal U$-limit | 8.8 |  |
+| subbasis also called subbase | recalled in 9.2 (1.1(b)) | name "Alexander's subbase lemma" kept |
+| clopen, $\beta D$, hat sets, Stone–Čech compactification | 9B Definitions | Chapter 15 generalizes; basis, dense, embedding recalled not redefined |
+| Cauchy filter, Cauchy net (metric) | Ch. 10 Definitions | diameter recalled from Ch. 3; Chapter 16 generalizes |
+| tagged partition, Riemann sum, mesh | 10.3 |  |
+| convergence (on a set), topological convergence | 10A, before 10.4 |  |
+| null set, almost everywhere | Background before 10.5 | elementary definition; Analysis Book I owns Lebesgue measure |
+| $\varepsilon$-small set | Exit 10 | preview of entourages (Ch. 16) |
 
 ## 6. Notation register
 
@@ -221,23 +263,41 @@ NF Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$, same order. NF 0.1 → 2.
 | $S^n$, $D^n$, $\mathring D^n$, $S^{-1}=\varnothing$ | spheres and disks | Ch. 3, 3.9 |
 | $\mathbb{RP}^n$ | real projective space $S^n/\pm$ | 3.8(d) |
 | $X^k$, $\Phi$, $M_g$ | skeleton, characteristic map, genus-$g$ surface | 3.9 |
+| $(x_d)_{d\in D}$ | net | Ch. 4 |
+| $\mathbf 1$, $\mathbf 1_F$ | all-ones point; indicator function | 4.1; Why nets and filters |
+| $\mathcal P(X)$ | power set | Why nets and filters |
+| $s_F$ | finite partial sum | 4.7 |
+| $T_d$ | tail of a net at $d$ | Ch. 5 |
+| $\mathcal N(p)$, $\mathcal F\to p$, $f_*\mathcal F$ | neighborhood filter, filter convergence, pushforward | Ch. 6 |
+| $\mathcal N^*_E(a)$ | punctured neighborhood filter | 6.3 |
+| $(x_{\phi(e)})_{e\in E}$ | subnet | Ch. 7 |
+| $\mu_{\mathcal U}$ | two-valued measure of an ultrafilter | 8.7 |
+| $\lim_{\mathcal U}x_n$ | ultralimit | 8.8 |
+| $\beta D$, $\widehat A$, $\iota$, $\bar f$, $e_n$ | ultrafilter space, hat sets, principal embedding, extension, principal ultrafilter at $n$ | 9B, 9.9, 9.10 |
+| $\chi_{\mathcal U}$ | indicator of an ultrafilter in $\{0,1\}^{\mathcal P(D)}$ | 9.8 |
+| $S(P)$, $\operatorname{mesh}(P)$, $\le'$ | Riemann sum, mesh, mesh preorder | 10.3 |
 
 ## 7. Forward references
 
 | Promise (text) | Made in | To be delivered in | Delivered? |
 |---|---|---|---|
-| Sequences cannot see the end of $[0,\omega_1)$ (Problems 4.6 and 7.8) | T3 Checkpoint | 4.6, 7.8 | no (later chapter) |
-| Net/filter closure descriptions (4.2, 6.4) | Ch. 1 Core path | 4.2, 6.4 | no (later chapter) |
-| Cofinite topology: a sequence of distinct points converges to every point (6.5(c)) | 1.6(c) | 6.5(c) | no (later chapter) |
-| Nets and filters converge in an initial topology iff images do (6.7(a), E12 second half) | 2.1(e), Ch. 2 Core path | 6.7(a) | no (later chapter) |
+| Sequences cannot see the end of $[0,\omega_1)$ (Problems 4.6 and 7.8) | T3 Checkpoint | 4.6, 7.8 | yes (I-2: 4.6(b), 7.8(f)) |
+| Net/filter closure descriptions (4.2, 6.4) | Ch. 1 Core path | 4.2, 6.4 | yes (I-2; both start from 1.2(a)) |
+| Cofinite topology: a sequence of distinct points converges to every point (6.5(c)) | 1.6(c) | 6.5(c) | yes (I-2; 6.5(c) recalls 1.6(c) for T1) |
+| Nets and filters converge in an initial topology iff images do (6.7(a), E12 second half) | 2.1(e), Ch. 2 Core path | 6.7(a) | yes (I-2; net form added) |
 | $q\times1_Z$ is a quotient map for LCH $Z$ (14.3(c)) | 2.4(c) | 14.3(c) | no (later chapter) |
-| Traditional proofs of 3.4/3.5 revisited as Three proofs (7.5, 7.7, 7.9, 7.10, 9.1) | Ch. 3 Core path | 7.5, 7.7, 7.9, 7.10, 9.1 | no (later chapter) |
-| $[0,\omega_1)$ sequentially compact not compact (7.8); $\beta\mathbb N$ compact not sequentially compact (9.10) | 3.6(f) | 7.8, 9.10 | no (later chapter) |
+| Traditional proofs of 3.4/3.5 revisited as Three proofs (7.5, 7.7, 7.9, 7.10, 9.1) | Ch. 3 Core path | 7.5, 7.7, 7.9, 7.10, 9.1 | yes (I-2; recall-and-compare edits) |
+| $[0,\omega_1)$ sequentially compact not compact (7.8); $\beta\mathbb N$ compact not sequentially compact (9.10) | 3.6(f) | 7.8, 9.10 | yes (I-2) |
 | Sorgenfrey line: normal (11.2(d)), square not normal (11.3), not metrizable (12.2) | 3.7(c) | 11.2(d), 11.3, 12.2 | no (later chapter) |
 | $\mathbb{RP}^n$ Hausdorff, second proof (11.8(b)) | 3.8(d) | 11.8(b) | no (later chapter) |
 | Every finite CW complex is Hausdorff (11.8(b)) | 3.9(e) | 11.8(b) | no (later chapter) |
-| Sequences suffice with countable neighborhood bases (4.5) | Exit 3(b) | 4.5 | no (later chapter) |
+| Sequences suffice with countable neighborhood bases (4.5) | Exit 3(b) | 4.5 | yes (I-2; 4.5(d) points back to Exit 3(b)) |
 | Back-references to CT 2.9, 4.2(d), 8.8(c), 12B prerequisite | 3.2(d), 2.5(c), 2.4(c), 3.6(a) | CT v3 (exists) | yes |
+| Stone–Čech for Tychonoff spaces generalizes 9B; the two constructions compared (15.3) | Ch. 9 Core path | Ch. 15 (15.2, 15.3) | no (later chapter) |
+| Tychonoff (9.3) used in Chapters 12, 14 and 15 (12.4, 14.5, 15.2) | Ch. 9 Core path | 12.4, 14.5, 15.2 | no (later chapter) |
+| Cauchy filters extended to uniform spaces; $\varepsilon$-small sets become entourages | Ch. 10 Core path, Exit 10 | Ch. 16 (16.3) | no (later chapter) |
+| Null sets and Lebesgue measure owned by Analysis Book I | Background before 10.5 | Analysis Book I, Ch. 3 | external |
+| Part III references in Part II written as plain text (15.3, Chapter 16) | Ch. 9, 10 | editor/assembly | — |
 
 ## 8. Choice log
 
@@ -255,6 +315,19 @@ NF Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$, same order. NF 0.1 → 2.
 | 3.7(b) | countable choice (countable subcovers, centers) |
 | 3.7(c) | countable choice (Lindelöf property of $\mathbb R_\ell$) |
 | Exit 3(b) | countable choice (one point in each $B(x,1/n)\cap A$) |
+| 4.1(b), 4.4(a), 4.7(b) | countable, through T2 (countable unions of countable/finite sets); not listed by NF, flagged by I-2 |
+| 4.5(b), (c) | countable (one point in each $V_n$); NF list |
+| 4.6(b), 7.8(b), 7.8(f) | countable, through T3(c) (strict upper bounds of countable sets); flagged by I-2 |
+| 6.3(d), (e) | countable (points $x_n\in B_n\setminus g^{-1}(W)$); flagged by I-2 |
+| 7.7(b) | full choice (a preimage of each term of a net); NF list |
+| 8.3(a) | Zorn; NF list |
+| 8.4(b)–(e), 8.5(b), 8.6(a), 8.8(e) | Zorn, through 8.3 |
+| 9.2(a) | Zorn; 9.2(b) choice function (a point outside the cylinders in each factor); NF list |
+| 9.3(a), 9.4(a) | Zorn through 8.5/8.6, plus a choice function for coordinate limits (avoidable for Hausdorff factors, 9.3(c)); NF list for 9.3 |
+| 9.7(b), 9.10(b) | Zorn, through 8.5 (the direction "every ultrafilter converges ⇒ compact"); 9.7 avoids Tychonoff, not the ultrafilter lemma |
+| 9.8(c) | through 9.3 |
+| 10.2 | countable; NF list. 10.3(b) inherits it through 10.2 |
+| Choice-free by design in Part II | 4.2 (pairs), 5.4, 7.2(b), 7.3 (triples), 7.4, 7.5, 7.9(e), 9.5 (the point of the problem), 9.9(a)–(c) |
 | Choice-free by design (noted in text) | 2.2(b) openness of projections; 3.4(a) separation lemma; 3.5(a)–(b) tube lemma and products; 3.6(c); 3.7(c) non-second-countability; T2(b) |
 
 ## 9. Changes to the outline
@@ -282,6 +355,28 @@ NF Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$, same order. NF 0.1 → 2.
 | I-1 | 3.9 parts reordered: (a) attaching/CW, (b) compact, (c) characteristic maps and closures, (d) cell structures, (e) Hausdorff forward reference with a non-Hausdorff quotient | Cell structures in (d) use compactness (b) and 3.4(c); closure equality needs Hausdorff |
 | I-1 | Cross-references to chapters outside this file written as plain text (e.g. 'Problem 6.7(a)'), not links | Targets do not yet exist; links would fail check 1. Editor (I-3) and assembly may convert them |
 | I-1 | No *(NF x.y)* provenance tags in the book text | Mapping table in the introduction carries provenance; tags listed in the notes |
+| I-2 | NF Introduction → section "Why nets and filters" (anchor `why-nets-and-filters`, new anchor type) at the start of Ch. 4, before Ch. 4's Core proof path. Kept: thesis and five senses, three-proofs table, roadmap, dictionary, short course, choice list, references (as "Sources"). "This book" → "this part" | Integration rule (iii); the anchor is needed for links from 10.6, 10.7 |
+| I-2 | NF Introduction's Prerequisites and Conventions trimmed to pointers to Part I (neighborhood, continuity, Hausdorff, compactness conventions are Part I's); $\mathcal P(X)$, $\mathbf 1_F$, filter/refinement and Kelley conventions kept | No silent redefinitions (§9 rule 4) |
+| I-2 | "How to work": NF's ★ (= harder) replaced by an explicit skip list (5.5, 7.6, 9.2, 9.5, 9.8, 10.5 and *(Harder.)* parts), keeping "but not 7.3 and 8.6" | Stars now mean difficulty; NF problem-level ★ became ★★★ per the outline table, NF part-level ★ became *(Harder.)* (4.7(c), 8.8(e), 9.11(b)) |
+| I-2 | Short course: "three proofs problem from each of Parts 4 and 6" → "multiple-proof problem from each of Chapters 7 and 9"; added a sentence asking short-course readers to read 6.7(a) | Ch. 9 has Four proofs; NF's short course omits NF 3.7 = 6.7, which is now Core and export E12 |
+| I-2 | Added a "Core proof path for Part II" paragraph to Why nets and filters, and a `## Core proof path` to each of Chs. 4–10 | Outline §3 chapter skeleton; outline Part II core path |
+| I-2 | Section headings: `## 9A. Products of compact spaces` (`section-9a`), `## 9B. Ultrafilters as points` (`section-9b`), **new** `## 10A. Cauchy filters, Riemann sums, and convergence spaces` (`section-10a`), `## 10B. What each language is for` (`section-10b`) | Outline names 9A, 9B, 10B; a 10B without 10A would read oddly |
+| I-2 | Chapter 9 Checkpoint: "The last part shows" → "The last chapter shows"; Ch. 8 Checkpoint: "The two capstones" → "The two sections of Chapter 9" | NF "Part 6. Two capstones" is now Chapter 9 with the outline's title |
+| I-2 | One-line Exits 4–10 added after each Checkpoint, format `**Exit N [title] ★**` + one sentence (no lettered part), anchors `exit-4`…`exit-10` | Integration rule (iv); I-1 exit format, shortened as the outline asks |
+| I-2 | Problems without lettered parts in NF (1.2, 1.3, 2.3, 3.4, 3.6, 4.4, 5.5, 6.3, 6.7, 7.2, E.1, E.3) given lettered parts: NF sentences kept verbatim as lead or split at sentence boundaries; guided steps added in 4.2(a)–(b), 4.3(a)–(b), 6.4(a)–(b), 7.4(a)–(c), 10.2(a)–(b) | Style guide §4 (every problem in parts) and §6 (guided proofs) |
+| I-2 | Bridges added before 7.3 (subnet from a refinement, on $0,1,0,1,\dots$) and 8.6 (why universal subnets cannot be subsequences); Worked example added in Ch. 6 (three filters at 0 pushed along the sign function) | §9 rule 2 (Bridge before each ★★★ Core) |
+| I-2 | Recall-and-compare edits: 7.5(c) (tube lemma 3.5(a), wording from the outline); 7.10(a) (reread 3.5(c)); 9.1(a)–(b) (recall 3.5(b); content is (c)); 7.7 lead (3.4(a)); 7.9 lead, (c), (d) (traditional proofs are 3.4(a), (c), including the closed-map and homeomorphism facts that Part I already proved) | Integration rule (v); the outline's edits table plus 7.9(c)–(d), which Part I's 3.4(c) also already proves |
+| I-2 | Further recall edits (no new statement): 4.5 lead and (d) (countable neighborhood base, continuity at $p$, metric case = 3.7(a)); 6.5(c) (cofinite T1 = 1.6(c)); 6.6(d) (box topology, Ch. 2); 6.7 lead and (c) (initial topology = 2.1; special cases = 2.1(d)); 7.5 lead (closed map, Ch. 2); 7.8 lead (sequentially compact, Ch. 3); 9.2 lead (subbasis = 1.1(b), "subbase" kept as an alternative name); 9B Definitions (basis, dense, embedding recalled; only "clopen" defined); 10A Definitions (diameter recalled) | §9 rule 4: do not silently redefine Part I terms |
+| I-2 | 6.7(a) also states the net version, and is bold as export E12 (second half); 6.7(d) cites 2.1(b) as the traditional proof (NF cited 0.1(c), product-only), with 2.2(c) for products | E12 requires "nets and filters converge iff their images do" |
+| I-2 | 9.3: Tychonoff statement in bold and tagged *(Export E11.)* | Export marking |
+| I-2 | 6.3(b): "$X=[-\infty,+\infty]$" → "with its order topology, 1.5" | The topology on the extended line was undefined |
+| I-2 | 4.5(d) changed from "Show that every point of a metric space has a countable neighborhood base" to "Recall from 3.7(a) … and compare (b) with Exit 3(b)" | Already proved in Part I |
+| I-2 | 8.8 lead: pointer "(8.3(b))" for the existence of a nonprincipal ultrafilter | Hypothesis made explicit |
+| I-2 | Background paragraph before 10.5 defines null sets and a.e. convergence elementarily, and notes that (c) works for any set of functions containing indicators of intervals and 0 | Avoids an unproved import (style guide §10 check 5) without a new cited theorem; NF's sentence "uses Lebesgue measure" kept |
+| I-2 | Choice tags *(Choice: …)* added throughout Part II, including uses NF did not list (4.1(b), 4.4(a), 4.6(b), 4.7(b), 6.3(d)–(e), 7.8(b), (f), and the uses through 8.3); the NF choice list kept and extended in Why nets and filters | Part I convention; outline §2 "flag every use" |
+| I-2 | Outline's renumbering example "0.2(d) → 3.4(d)" corrected to 3.4(b) (in 9.9(b)) | Part I put the $O\subseteq\overline O\subseteq V$ lemma in 3.4(b) |
+| I-2 | Links to Part I anchors (in the Ch01–03 file) used as live links; links to Part III left as plain text | They resolve once Parts I–II are merged (checked against the union of both files) |
+| I-2 | No *(NF x.y)* tags in the book text; the opening note of Why nets and filters states the rule NF Part $p$ → Chapter $p+3$ | As I-1 |
 
 ## 10. Concordance (only if numbers moved after editing)
 
@@ -299,7 +394,13 @@ NF Part $p$ (for $p=1,\dots,7$) becomes Chapter $p+3$, same order. NF 0.1 → 2.
 |---|---|---|
 | Exit format: is `**Exit N [title] ★★**` with anchor `exit-N` acceptable, or should exits be unstarred `**Exit.**` paragraphs as in the CT book? | I-1 | |
 | 2.4(c): keep the Challenge proof that $q\times1_{\mathbb Q}$ is not a quotient map (as drafted), or revert to 'state only' and add a Theorem (cited) row? | I-1 | |
-| First countability is defined in Ch. 3 (3.7) while NF 1.5 (now 4.5) defines 'countable neighborhood base' again. Keep both (NF text intact) or replace 4.5's definition by a pointer? | I-1 | |
-| The cofinite-topology sequence fact appears as a forward reference in 1.6(c) to 6.5(c) (NF 3.5(c)); NF 0.2 content appears as 3.4. Editor I-3 should check for duplicated wording. | I-1 | |
+| First countability is defined in Ch. 3 (3.7) while NF 1.5 (now 4.5) defines 'countable neighborhood base' again. Keep both (NF text intact) or replace 4.5's definition by a pointer? | I-1 | I-2: kept NF's wording, prefixed by "Recall from Chapter 1", with a pointer to 3.7; 4.5(d) recalls 3.7(a). Author to confirm. |
+| The cofinite-topology sequence fact appears as a forward reference in 1.6(c) to 6.5(c) (NF 3.5(c)); NF 0.2 content appears as 3.4. Editor I-3 should check for duplicated wording. | I-1 | I-2: 6.5(c) now recalls T1 from 1.6(c) and keeps only the sequence fact; 7.7, 7.9 recall 3.4. |
 | Should Part headings ('Part I. Spaces and maps') appear in the markdown, given that `#` becomes a chapter in the report class? Left to final assembly. | I-1 | |
 | Convention: $\varnothing$ is connected (Munkres). Confirm. | I-1 | |
+| Part II adds *(Choice: …)* tags at places NF did not list (countable unions in 4.1(b), 4.4(a), 4.7(b); strict upper bounds in 4.6(b), 7.8(b), (f); 6.3(d)). Keep them, or keep NF's shorter list only? | I-2 | |
+| Problems NF stated without lettered parts now have parts (some with added guided steps, e.g. 4.3(b), 7.4(a)–(c), 10.2(a)–(b)). Acceptable under "keep the text intact"? The original sentences are all kept. | I-2 | |
+| One-line exits (no lettered part) differ in shape from I-1's multi-part exits. Uniform format for the editor? | I-2 | |
+| Section 10A heading ("Cauchy filters, Riemann sums, and convergence spaces") is new; the outline names only 10B. Keep? | I-2 | |
+| "Why nets and filters" is a `##` section placed before Chapter 4's `## Core proof path`. The build places no page break before it (it directly follows the chapter heading). Should it instead be a Part II opening page before Chapter 4? Left to final assembly. | I-2 | |
+| The short course of NF omits NF 3.7 (= 6.7, now Core and export E12). I-2 added a sentence asking readers to read 6.7(a). Alternatively drop 6.7 from the omission list. | I-2 | |
