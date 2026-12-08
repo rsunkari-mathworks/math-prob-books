@@ -2,7 +2,7 @@
 
 *The shared memory between agent sessions. Every drafting, editing and errata agent reads this file first and returns an updated copy before finishing. Keep the file name; the updated copy replaces the previous one. Do not delete rows: mark them as moved or removed, with a reason.*
 
-**Last updated by:** Session I-3D (the author's decisions on the open questions for Parts I–II applied), 2026-12-08. Report: `notes/Topology-Through-Problems-I-Part1-2-Author-Decisions-Report-v1.md`; the part file was updated in place; the author's answers are in §12, the changes in §9, and the instructions for final assembly in §13. Previous: Session I-3 (editor, Parts I–II: toolkit and Chapters 1–10), 2026-12-08. Merged part file: `parts/Topology-Through-Problems-I-Part1-2-v1.md`; editor's report: `notes/Topology-Through-Problems-I-Part1-2-Editor-Report-v1.md`; first exports table: `Topology-I-Exports-v1.md`. Previous: Session I-2 (Part II, Chapters 4–10, drafting from *Nets and Filters* v2), 2026-12-08; Session I-1 (toolkit and Chapters 1–3, drafting), 2026-12-08
+**Last updated by:** Errata session for Parts I–II, 2026-12-08: the errata of solutions batches S1–S4 verified and applied (six accepted, none rejected; S3-1 accepted in a sharpened wording). Part file corrected in place; solutions files S1, S3 and S4 brought into agreement; no renumbering; no export statement changed. Report: `notes/Topology-Through-Problems-I-Errata-Report-Parts-v1.md`; log in §11, changes in §9. Previous: Session I-3D (the author's decisions on the open questions for Parts I–II applied), 2026-12-08. Report: `notes/Topology-Through-Problems-I-Part1-2-Author-Decisions-Report-v1.md`; the part file was updated in place; the author's answers are in §12, the changes in §9, and the instructions for final assembly in §13. Previous: Session I-3 (editor, Parts I–II: toolkit and Chapters 1–10), 2026-12-08. Merged part file: `parts/Topology-Through-Problems-I-Part1-2-v1.md`; editor's report: `notes/Topology-Through-Problems-I-Part1-2-Editor-Report-v1.md`; first exports table: `Topology-I-Exports-v1.md`. Previous: Session I-2 (Part II, Chapters 4–10, drafting from *Nets and Filters* v2), 2026-12-08; Session I-1 (toolkit and Chapters 1–3, drafting), 2026-12-08
 
 ## 0. Standing instructions from the author (every session reads and follows these)
 
@@ -26,17 +26,17 @@ In practice, for every drafting, editing, solutions, errata and assembly session
 
 | Chapter | Drafted | Edited (part pass) | Solutions written | Errata applied |
 |---|---|---|---|---|
-| Toolkit | drafted (I-1) | edited (I-3) | | |
-| 1 | drafted (I-1) | edited (I-3) | | |
-| 2 | drafted (I-1) | edited (I-3) | | |
-| 3 | drafted (I-1) | edited (I-3) | | |
-| 4 | drafted (I-2) | edited (I-3) | | |
-| 5 | drafted (I-2) | edited (I-3) | | |
-| 6 | drafted (I-2) | edited (I-3) | | |
-| 7 | drafted (I-2) | edited (I-3) | | |
-| 8 | drafted (I-2) | edited (I-3) | | |
-| 9 | drafted (I-2) | edited (I-3) | | |
-| 10 | drafted (I-2) | edited (I-3) | | |
+| Toolkit | drafted (I-1) | edited (I-3) | batch S1 | applied (errata session, Parts I–II) |
+| 1 | drafted (I-1) | edited (I-3) | batch S1 | applied (errata session, Parts I–II) |
+| 2 | drafted (I-1) | edited (I-3) | batch S1 | applied (errata session, Parts I–II) |
+| 3 | drafted (I-1) | edited (I-3) | batch S1 | applied (errata session, Parts I–II) |
+| 4 | drafted (I-2) | edited (I-3) | batch S2 | applied (errata session, Parts I–II) |
+| 5 | drafted (I-2) | edited (I-3) | batch S2 | applied (errata session, Parts I–II) |
+| 6 | drafted (I-2) | edited (I-3) | batch S2 | applied (errata session, Parts I–II) |
+| 7 | drafted (I-2) | edited (I-3) | batch S3 | applied (errata session, Parts I–II) |
+| 8 | drafted (I-2) | edited (I-3) | batch S3 | applied (errata session, Parts I–II) |
+| 9 | drafted (I-2) | edited (I-3) | batch S4 | applied (errata session, Parts I–II) |
+| 10 | drafted (I-2) | edited (I-3) | batch S4 | applied (errata session, Parts I–II) |
 | 11 | | | | |
 | 12 | | | | |
 | 13 | | | | |
@@ -73,8 +73,8 @@ Pre-filled from the outline with status *planned*. Prerequisite problems appear 
 | 3.5 | problem-3-5 | Core: the tube lemma, finite products, Heine–Borel | ★★ | Tube lemma; $X\times K$ compact; $[0,1]$ compact; Heine–Borel | edited |
 | 3.6 | problem-3-6 | Core: compactness in metric spaces | ★★★ | Lebesgue number; uniform continuity; compact ⇔ seq. compact ⇔ complete + totally bounded, choices named; contrast 7.8, 9.10 | edited |
 | 3.7 | problem-3-7 | Core: countability axioms | ★★ | Second countable ⇒ separable, Lindelöf; equivalence for metric spaces; Sorgenfrey line | edited |
-| 3.8 | problem-3-8 | Application: recognizing quotients by compactness | ★★ | $[0,1]/\{0\sim1\}\cong S^1$; $D^n/S^{n-1}\cong S^n$; torus; $\mathbb{RP}^n$ compact Hausdorff, $\mathbb{RP}^1\cong S^1$ | edited |
-| 3.9 | problem-3-9 | Core: cell complexes | ★★ | Attaching cells, finite CW complexes; compact; characteristic maps; structures on $S^n$, torus, $M_g$, $\mathbb{RP}^n$; Hausdorff forward to 11.8 | edited |
+| 3.8 | problem-3-8 | Application: recognizing quotients by compactness | ★★ | $[0,1]/\{0\sim1\}\cong S^1$; $D^n/S^{n-1}\cong S^n$ for $n\ge1$ (erratum S1-2); torus; $\mathbb{RP}^n$ compact Hausdorff, $\mathbb{RP}^1\cong S^1$ | edited |
+| 3.9 | problem-3-9 | Core: cell complexes | ★★ | Attaching cells, finite CW complexes; compact; characteristic maps; structures on $S^n$, torus, $M_g$, $\mathbb{RP}^n$; (e) every finite CW complex is Hausdorff, proved directly by attaching cells (erratum S1-3; 11.8(b) is a second proof) | edited |
 | Exit 3 | exit-3 | What sequences proved | ★★ | Which sequence proofs need a metric; cocountable topology defeats sequences | edited |
 | 4.1 | problem-4-1 | Core: where sequences fail (NF 1.1) | ★ | $\{0,1\}^I$, $I$ uncountable: $\mathbf 1\in\overline A$ (finite supports), no sequence from $A$ reaches it, the net $\mathbf 1_F$ does | edited |
 | 4.2 | problem-4-2 | Core: nets detect closure (NF 1.2) | ★★ | $p\in\overline A$ iff a net in $A$ converges to $p$; choice-free net on pairs $(U,a)$; split into (a)–(c) | edited |
@@ -134,7 +134,7 @@ Pre-filled from the outline with status *planned*. Prerequisite problems appear 
 | 10.2 | problem-10-2 | Core: completeness (NF 7.2) | ★★ | Completeness by sequences, filters, nets; guided parts (a)–(c) added | edited |
 | 10.3 | problem-10-3 | Transfer: Riemann sums as a net (NF 7.3) | ★★ | Refinement preorder directed, not partial; Cauchy net of Riemann sums; mesh preorder, same limit | edited |
 | 10.4 | problem-10-4 | Core: from convergence to topology (NF 7.4) | ★★ | Convergence spaces; open sets of a convergence; topological iff coincides with $\tau$ | edited |
-| 10.5 | problem-10-5 | Extension: almost-everywhere convergence is not topological (NF 7.5) | ★★★ | Subsequence principle; typewriter sequence; no a.e. topology. Null sets defined in a Background paragraph. (c) reworded by I-3 to fix the limits (errata log). Cited by Analysis Book I as NF 7.5 | edited |
+| 10.5 | problem-10-5 | Extension: almost-everywhere convergence is not topological (NF 7.5) | ★★★ | Subsequence principle; typewriter sequence; no a.e. topology. Null sets defined in a Background paragraph. (c) reworded by I-3 to fix the limits (errata log). The Background now also asks for the proof that $[0,1]$ is not null, and (c) points to it (erratum S4-1). Cited by Analysis Book I as NF 7.5 | edited |
 | 10.6 | problem-10-6 | The dictionary (NF E.1) | ★ | Complete the dictionary; which rows are more than translations | edited |
 | 10.7 | problem-10-7 | The proof ledger (NF E.2) | ★★ | Ledger of what each multiple proof used | edited |
 | 10.8 | problem-10-8 | Nets are not redundant (NF E.3) | ★★ | Essay: when nets, when covers, why filters | edited |
@@ -316,7 +316,7 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | $[0,\omega_1)$ sequentially compact not compact (7.8); $\beta\mathbb N$ compact not sequentially compact (9.10) | 3.6(f) | 7.8, 9.10 | yes (I-2); verified and linked I-3 |
 | Sorgenfrey line: normal (11.2(d)), square not normal (11.3), not metrizable (12.2) | 3.7(c) | 11.2(d), 11.3, 12.2 | no (later chapter) |
 | $\mathbb{RP}^n$ Hausdorff, second proof (11.8(b)) | 3.8(d) | 11.8(b) | no (later chapter) |
-| Every finite CW complex is Hausdorff (11.8(b)) | 3.9(e) | 11.8(b) | no (later chapter) |
+| Every finite CW complex is Hausdorff (11.8(b)) | 3.9(e) | 11.8(b) | **Superseded (errata session, S1-3):** 3.9(e) now proves it directly (attaching cells to a Hausdorff space), and its text reads "Problem 11.8(b) gives a second proof, through normality". The Chapter 11 drafter should write 11.8(b) as a *second proof* of 3.9(e), not as "completing 3.9(d)" (outline §5, 11.8(b)). Second proof: no (later chapter) |
 | Sequences suffice with countable neighborhood bases (4.5) | Exit 3(b) | 4.5 | yes (I-2; 4.5(d) points back to Exit 3(b)); verified and linked I-3 |
 | $e:[0,1)\to S^1$ repaired by the quotient $[0,1]/\{0\sim1\}$ (3.8(a)) | 1.3(b) | 3.8(a) | yes; verified I-3 |
 | Pasting lemma as a final-topology statement (2.3(a)); used for paths (3.2) and gluing (2.5(c)) | 1.3(c), Ch. 1 Core path | 2.3(a), 3.2(a), 2.5(c) | yes; verified I-3 |
@@ -364,12 +364,12 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | 6.3(d), (e) | countable (points $x_n\in B_n\setminus g^{-1}(W)$); flagged by I-2 |
 | 7.7(b) | full choice (a preimage of each term of a net); NF list |
 | 8.3(a) | Zorn; NF list |
-| 8.4(b)–(e), 8.5(b), 8.6(a), 8.8(e) | Zorn, through 8.3 |
+| 8.4(b)–(e), 8.5(b), 8.6(a), 8.8 (lead), 8.8(e) | Zorn, through 8.3. The 8.8 lead tag (erratum S3-1) is for the *existence* of the nonprincipal $\mathcal U$; given $\mathcal U$, 8.8(a)–(d) use no choice. 8.7(b) is a conditional statement about a given nonprincipal ultrafilter and stays untagged |
 | 9.2(a) | Zorn; 9.2(b) choice function (a point outside the cylinders in each factor); NF list |
 | 9.3(a), 9.4(a) | Zorn through 8.5/8.6, plus a choice function for coordinate limits (avoidable for Hausdorff factors, 9.3(c)); NF list for 9.3 |
-| 9.7(b), 9.10(b) | Zorn, through 8.5 (the direction "every ultrafilter converges ⇒ compact"); 9.7 avoids Tychonoff, not the ultrafilter lemma |
+| 9.7(b), 9.9(d), 9.10(b), 9.11(b) | Zorn, through 8.5 (the direction "every ultrafilter converges ⇒ compact"); 9.7 avoids Tychonoff, not the ultrafilter lemma. 9.9(d) and 9.11(b) inherit it through the compactness of $\beta D$ (9.7); tags added by the errata session (S4-2). 9.9(a)–(c) remain choice-free |
 | 9.8(c) | through 9.3 |
-| 10.2 | countable; NF list. 10.3(b) inherits it through 10.2 |
+| 10.2 | countable; NF list. 10.3(b) inherits it through 10.2, now tagged in the text and named in the choice list of "Why nets and filters" (erratum S4-2). For $\mathbb R$ it is avoidable (lim sup of the Cauchy net, as in 7.10(c)); the S4 solution of 10.2(c) says so |
 | Choice-free by design in Part II | 4.2 (pairs), 5.4, 7.2(b), 7.3 (triples), 7.4, 7.5, 7.9(e), 9.5 (the point of the problem), 9.9(a)–(c) |
 | 6.6(e) | none (the neighborhood base at $x$ in $[0,1]^{\mathbb N}$ is explicit; only finitely many radii are compared). The remark that sequences then suffice goes through 4.5(b)–(c), which use countable choice |
 | Choice-free by design (noted in text) | 2.2(b) openness of projections; 3.4(a) separation lemma; 3.5(a)–(b) tube lemma and products; 3.6(c); 3.7(c) non-second-countability; T2(b) |
@@ -437,6 +437,12 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | I-3D | 10.7(b): "clearly" kept (original *Nets and Filters* question) | Author decision 9 |
 | I-3D | 4.5: no change (NF wording kept, "Recall from Chapter 1 …", pointer to 3.7; 4.5(d) recalls 3.7(a)) | Author confirms I-1's question |
 | I-3D | 2.4(c): no change (Challenge proof kept; no cited theorem); Part II's extra choice tags, the added lettered parts and the 10A heading: no change | Author decisions 1 and 6 |
+| Errata (Parts I–II) | 2.1(d): parenthesis after the (unchanged) bold export sentence: for products the statement is the Chapter 2 definition; check that the finite intersections of $\pi_1^{-1}(U)$, $\pi_2^{-1}(V)$ are the sets $U\times V$ of 1.6(d) (compare 2.2(a)) | Erratum S1-1 |
+| Errata (Parts I–II) | 3.8(b): "For $n\ge1$, show that $D^n/S^{n-1}\cong S^n$", plus the question why $n=0$ is excluded | Erratum S1-2 (false for $n=0$); outline §5's 3.8(b) has no $n\ge1$ |
+| Errata (Parts I–II) | 3.9(e): retitled *(Hausdorff.)*; guided proof that attaching finitely many $n$-cells to a Hausdorff space gives a Hausdorff space (saturated open sets, radial thickening), hence every finite CW complex is Hausdorff; "11.8(b) gives a second proof, through normality". 3.9(c): "which by (e) is always the case". Ch. 3 Core path bullet for 3.9: "which are compact and Hausdorff" | Erratum S1-3 ($M_g$, $g\ge2$, had no route). **Deviation from outline §5:** 3.9 (outline's (d)) is no longer a forward reference to 11.8, and 11.8(b) becomes a second proof rather than "completing 3.9(d)" |
+| Errata (Parts I–II) | 8.8 lead: tag *(Choice: Zorn, through 8.3(b), for the existence of $\mathcal U$; once $\mathcal U$ is given, parts (a)–(d) use no choice.)* | Erratum S3-1 |
+| Errata (Parts I–II) | Tags added: 9.9(d) and 9.11(b) *(Choice: Zorn, through 9.7.)*; 10.3(b) *(Choice: countable, through 10.2.)*; "Why nets and filters", Conventions: the list of indirect countable-choice uses gains "[10.3](b) through [10.2]" | Erratum S4-2 |
+| Errata (Parts I–II) | Background before 10.5: added that $[0,1]$ is not null, with a guided proof (enlarge to open intervals, compactness 3.5(c), chain of overlapping intervals); 10.5(c) gains one guiding sentence ("Apply (a) to $(f_n)$ and the limit $0$, and use that $[0,1]$ is not null"). Statement of 10.5(c) unchanged | Erratum S4-1 |
 
 ## 10. Concordance (only if numbers moved after editing)
 
@@ -450,6 +456,13 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 |---|---|---|---|
 | 10.5(c) (NF 7.5): "no topology … whose convergent sequences are exactly the almost-everywhere convergent ones" does not say that the *limits* agree. The guided proof applies 10.5(a) to the limit $0$, so it needs a topology in which $f_n\to f$ exactly when $f_n\to f$ a.e. Reworded to say exactly that. | I-3 | Part1-2-v1, 10.5(c) | Yes (made precise; the intended theorem and its proof are unchanged). Solutions agent: state the hypothesis on limits explicitly. |
 | Outline §5 (Part II integration rule) example "0.2(d) → 3.4(d)" is wrong; NF 0.2(d) is 3.4(b) (3.4(d) is the extreme value theorem) | I-2, confirmed I-3 | Outline only (book text already correct, 9.9(b)); recorded in the exports map | No (book text) |
+| **S1-1** (2.1(d)): the reader is asked to prove that the product topology is the initial topology for the projections, which is the Chapter 2 definition. **Accepted** (editorial; mathematics correct). Parenthesis added after the bold export sentence, asking for the real check (agreement with the $U\times V$ topology of 1.6(d)), done directly from cylinders so as not to lean on 2.2(a), which comes later. | Solutions S1 | Part1-2-v1, 2.1(d); solutions S1 2.1(d) and header note updated | No (bold export sentence unchanged; a clarifying parenthesis only). E12 unchanged |
+| **S1-2** (3.8(b)): $D^n/S^{n-1}\cong S^n$ is false for $n=0$ ($D^0/\varnothing$ is a point; $S^0$ has two points). **Accepted.** | Solutions S1 | Part1-2-v1, 3.8(b): "For $n\ge1$", and a question why $n=0$ is excluded | Yes (restricted to $n\ge1$). Solutions S1 3.8(b) updated: the remark on $n=0$ now answers the added question |
+| **S1-3** (3.9(e)): "explain why each complex in (d) is Hausdorff" has no guided route for $M_g$, $g\ge2$, which (d) *defines* as a complex. **Accepted.** | Solutions S1 | Part1-2-v1, 3.9(e) (guided lemma: attaching cells preserves Hausdorff; induction on skeleta), 3.9(c) (one clause), Ch. 3 Core path | No (the question is unchanged; a guided step is added, and 11.8(b) becomes a second proof). Solutions S1 3.9 notes updated; the proof was already there. Forward reference row updated (§7) |
+| **S3-1** (8.8 lead): nonprincipal ultrafilter assumed without a choice tag. **Accepted, with a sharpened tag**: the tag names the existence of $\mathcal U$ as the use, and says that (a)–(d) need no choice once $\mathcal U$ is given, which settles the errata agent's convention question for this problem. 8.7(b), a conditional statement, is left untagged. | Solutions S3 | Part1-2-v1, 8.8 lead; choice log §8 | No (tag only). Solutions S3 8.8 remark updated |
+| **S4-1** (Background before 10.5; 10.5(c)): the route needs "$[0,1]$ is not null", which the book neither proves nor cites. **Accepted.** | Solutions S4 | Part1-2-v1, Background before 10.5 (guided proof via 3.5(c)); 10.5(c) (one guiding sentence) | No (statements of 10.5(a)–(c) unchanged). Solutions S4 10.5 header note updated; the lemma was already proved there along the same route |
+| **S4-2** (9.9(d), 9.11(b), 10.3(b)): inherited uses of choice not tagged. **Accepted.** Checked: 9.9(d) needs compactness of $\beta D$ (9.7, Zorn through 8.5); 9.11(b) surjectivity needs boundedness of continuous $h$ on compact $\beta\mathbb N$; 10.3(b) uses 10.2's direction "sequences ⇒ nets", which goes through 10.2(b) (countable). 9.9(a)–(c) stay choice-free. The optional remark in 10.2(c) (choice avoidable for $\mathbb R$) was not added to the book; the S4 solution of 10.2(c) already makes it. | Solutions S4 | Part1-2-v1, 9.9(d), 9.11(b), 10.3(b); "Why nets and filters" choice list; choice log §8 | No (tags only). Solutions S4 already carried the tags |
+| S2: no errata reported; the points S2 flagged as "not errata" (4.1(b) tag, 5.4(a), 5.5(b) wording, 6.3(e), 6.6(d)–(e), 5.5's ★★★) were reviewed and need no change. S3's note on 7.3(e) and S4's notes on 10.5(b), 9.5, 9.8 and 10.3(a) likewise need no change. | Solutions S2–S4 | — | — |
 
 ## 12. Open questions for the author
 
@@ -471,6 +484,8 @@ I-3D: every term in this register is set in **bold** at its point of definition 
 | 10.7(b) (NF E.2) asks "Is there a row where the traditional proof is clearly the best?". The style guide bans "clearly" as a proof shortcut; here it is part of a question in the original text, so I-3 kept it. Confirm. | I-3 | Author (2026-12-08): keep "clearly" in 10.7(b): it is the original *Nets and Filters* question (decision 9). Done: no change. |
 | Outline §4's running example "Hilbert cube: product convergence (6.6)" has no counterpart in the text of 6.6 (NF 3.6 has no Hilbert cube). Leave the trace to the introduction, or add a sentence to 6.6(b)? I-3 did not change NF text for this. | I-3 | Author (2026-12-08): add a short part to 6.6 on the Hilbert cube, in the guided style (decision 9). Done: 6.6(e), at the end of the problem (no renumbering): coordinatewise convergence of sequences in $[0,1]^{\mathbb N}$; $e^{(k)}\to0$, not uniformly and not in the box topology; a countable neighborhood base, so sequences suffice (4.5); contrast with 4.1, 4.5(e); pointers to 12.1, 12.4. The exports file's NF map row for 3.6 needs updating (§4). |
 | Part II Core-labeled problems that are not on the outline's Part II Core proof path (4.1, 5.1, 6.4, 6.5, 7.2, 8.4) are not listed in their chapters' Core proof paths, whereas in Part I every Core problem is listed. I-3 kept the outline's path. Add them, or relabel? | I-3 | Author (2026-12-08): add 4.1, 5.1, 6.4, 6.5, 7.2, 8.4 to their chapters' Core proof paths with live links; do not relabel (decision 5). Done: one bullet each; the "Core proof path for Part II" paragraph names them in an added sentence. |
+| Choice tags for *assumed* objects: 8.8's lead now carries a tag for the existence of its nonprincipal ultrafilter (erratum S3-1), worded so that (a)–(d) are marked choice-free. Other places that assume a given ultrafilter without constructing it (8.7(b); 9B's nonprincipal points of $\beta\mathbb N$; the Bridge before 8.6) stay untagged. Is this the convention the author wants (tag where a problem's lead supplies the object through 8.3; no tag for conditional statements)? | Errata session, Parts I–II | |
+| 3.9(e) now proves directly that every finite CW complex is Hausdorff (erratum S1-3). Outline §5 says 11.8(b) "completes 3.9(d)". Confirm that 11.8(b) should be written as a second proof (through normality, and compared with the direct proof), as the text of 3.9(e) now promises. | Errata session, Parts I–II | |
 
 ## 13. Instructions for final assembly (I-19)
 
@@ -480,5 +495,5 @@ Recorded by I-3D from the author's decisions of 2026-12-08. These are layout cha
 |---|---|---|
 | Part headings | Every part gets a part heading: "Part I. Spaces and maps" (before Chapter 1), "Part II. Nets and filters" (before Chapter 4), "Part III. Separation, metrization, and function spaces" (before Chapter 11). The opening toolkit stays before Part I, outside the parts. In the report class `#` is a chapter, so use a part-level division (for example a raw `\part{…}` before the chapter, or pandoc's part division) and check the table of contents; give each heading an anchor (`part-1`, `part-2`, `part-3`) if anything links to it. | Author decision 7; I-1's open question |
 | "Why nets and filters" as the Part II opening page | Move the section "Why nets and filters" (anchor `why-nets-and-filters`, now a `##` section inside Chapter 4, directly after the chapter heading) to the Part II opening page: after the Part II heading and before the heading of Chapter 4, starting on its own page. Keep the anchor and all its content (five senses, three-proofs table, roadmap, prerequisites, how to work, Core proof path for Part II, suggested routes, conventions, dictionary, sources). Chapter 4 then opens with its own `## Core proof path`. Check the links to it from 10.6 and 10.7, and the build's page-break rule (style guide §9, step 6). | Author decision 7; I-2's open question |
-| Exports file `Topology-I-Exports-v1.md` | If I-10 has not already done so: (i) NF map row 3.6 → 6.6: "Split into (a)–(d); (e) added: the Hilbert cube (author decision, I-3D)"; (ii) "Unnumbered NF material" and the general-rule paragraph: "Why nets and filters" is the Part II opening page, not the start of Chapter 4; (iii) the short course now keeps 6.7. | I-3D changes (§9) |
+| Exports file `Topology-I-Exports-v1.md` | If I-10 has not already done so: (i) NF map row 3.6 → 6.6: "Split into (a)–(d); (e) added: the Hilbert cube (author decision, I-3D)"; (ii) "Unnumbered NF material" and the general-rule paragraph: "Why nets and filters" is the Part II opening page, not the start of Chapter 4; (iii) the short course now keeps 6.7; (iv) optionally, NF map row 7.5 → 10.5: "the Background also asks for the proof that $[0,1]$ is not null (erratum S4-1)", and row 5.8 → 8.8: "the lead carries a choice tag for the existence of $\mathcal U$ (erratum S3-1)". No export statement changed in the errata session, so the exports file was not edited. | I-3D changes (§9); errata session (§11) |
 | Introduction and "How to use this book" | State the conventions settled by the author: defined terms in bold at the point of definition; the empty space is connected (Munkres), with components nonempty and $\pi_0(\varnothing)=\varnothing$. Trace the running example "Hilbert cube" through 6.6(e), 12.1, 12.4, 12.2–12.3. Follow the standing preference (§0) in the front and back matter: keep cross-connections. | Author decisions 2, 3, 9; standing preference |
