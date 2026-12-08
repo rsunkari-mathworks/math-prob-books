@@ -26,6 +26,10 @@ Quality comes from three things: each subagent getting one chapter-sized job, th
 | `analysis/` | The analysis series' requirements file (and later its files, if the author adds them) |
 | `geometry/` | The geometry book plan |
 | `sources/` | `nets-and-filters-v2.md`; the author's *Nets and Filters* solutions companion goes here when supplied |
+| `analysis/` (root) | Analysis prompts (`Analysis-Agent-Prompts-v1.md`; session codes AI-n, AII-n, AIII-n, AIV-n); the requirements file for the topology books |
+| `analysis/book-1-metric-measure/`, `analysis/book-2-complex/`, `analysis/book-3-functional/`, `analysis/book-4-where-analyses-meet/` | One analysis book each: its outline, ledger and `Analysis-N-Exports-v1.md` at the folder root, and the subfolders `chapters/`, `notes/`, `parts/`, `solutions/` |
+| `analysis/sources/` | The author's real analysis notes (`Real-Analysis-Revision-*.md`) and problem list (`Road-to-Modular-Forms.pdf`), used by Book I Part A, Book II and Book IV |
+| `analysis/tools/` | `ledger.py` and `prompts.py`: generators for the analysis ledgers and prompts file |
 
 In each topology volume folder:
 
@@ -36,6 +40,8 @@ In each topology volume folder:
 | `parts/` | `…-PartN-v1.md` (edited parts; Volume I uses `Part1-2` and `Part3`) |
 | `solutions/` | `…-Solutions-Sk-v1.md`, `…-Errata-Sk-v1.md` |
 | volume root | the ledger, the outline, `Topology-I-Exports-v1.md` or `Topology-II-Exports-v1.md`, and the final book, workbook and solutions files |
+
+Each analysis book folder has the same layout. Chapter files are `Analysis-Through-Problems-N-ChCC-v1.md`, where `N` is the book's roman numeral and `CC` the two-digit series-wide chapter number (Book II starts at `Ch07`). Part files are `…-PartX-v1.md`, with `X` a letter: A–B in Book I, C–D in Book II, E–F in Book III, G–H in Book IV. Exports tables are `Analysis-N-Exports-v1.md`, at the book folder's root.
 
 **Mapping attachments to paths.** The prompts files were written for a person who attaches files to a chat. Each "Attach" item names a file; find it with `find . -name 'FILENAME'`. Items that name no single file mean:
 - "all the Notes files for these chapters": the matching files in `notes/`;
